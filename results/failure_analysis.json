@@ -1,0 +1,147 @@
+[
+  {
+    "failure_id": "fail_01",
+    "failure_mode": "Incorrect Escalation Decision",
+    "customer_input": "@339024 I'm sorry for the troubles w/this delivery, Dan! Contact us by Phone/Chat: https://t.co/JzP7hlA23B & we'll be glad to help!^FR",
+    "retrieved_evidence": [
+      "335240",
+      "330169",
+      "40405"
+    ],
+    "model_output": {
+      "intent": "delivery_delay_tracking",
+      "intent_confidence": 0.3393,
+      "response": "I understand your concern. Intent classification confidence (0.34) is below threshold (0.5). I am transferring your request to a specialist support representative for direct assistance.",
+      "decision": "ESCALATE",
+      "escalation_reason": "Intent classification confidence (0.34) is below threshold (0.5).",
+      "evidence_ids": [
+        "335240",
+        "330169",
+        "40405"
+      ]
+    },
+    "expected_behavior": {
+      "expected_intent": "delivery_delay_tracking",
+      "expected_decision": "auto_handle"
+    },
+    "why_it_failed": "Model predicted intent 'delivery_delay_tracking' with decision 'ESCALATE', whereas ground truth was intent 'delivery_delay_tracking' with decision 'auto_handle'.",
+    "hypothesis": "Keyword ambiguity and dense vector space overlap between delivery delay inquiries and payment refund requests.",
+    "potential_fix": "Add fine-grained n-gram phrase regex patterns and fine-tune cross-encoder threshold on financial refund intent boundaries."
+  },
+  {
+    "failure_id": "fail_02",
+    "failure_mode": "Incorrect Escalation Decision",
+    "customer_input": "@741300 I'm sorry! This isn't the kind of experience we want you to have with us! We'd like to ensure this is looked into and addressed.\nPlease provide details of your delivery experience here: https://t.co/P2JOkKopNY ^WT",
+    "retrieved_evidence": [
+      "181244",
+      "218145",
+      "126849"
+    ],
+    "model_output": {
+      "intent": "delivery_delay_tracking",
+      "intent_confidence": 0.336,
+      "response": "I understand your concern. Intent classification confidence (0.34) is below threshold (0.5). I am transferring your request to a specialist support representative for direct assistance.",
+      "decision": "ESCALATE",
+      "escalation_reason": "Intent classification confidence (0.34) is below threshold (0.5).",
+      "evidence_ids": [
+        "181244",
+        "218145",
+        "126849"
+      ]
+    },
+    "expected_behavior": {
+      "expected_intent": "delivery_delay_tracking",
+      "expected_decision": "auto_handle"
+    },
+    "why_it_failed": "Model predicted intent 'delivery_delay_tracking' with decision 'ESCALATE', whereas ground truth was intent 'delivery_delay_tracking' with decision 'auto_handle'.",
+    "hypothesis": "Keyword ambiguity and dense vector space overlap between delivery delay inquiries and payment refund requests.",
+    "potential_fix": "Add fine-grained n-gram phrase regex patterns and fine-tune cross-encoder threshold on financial refund intent boundaries."
+  },
+  {
+    "failure_id": "fail_03",
+    "failure_mode": "Incorrect Escalation Decision",
+    "customer_input": "@667969 We aim to deliver your package by the estimated delivery date provided at checkout. Once shipped, it'll take 2 business days to reach you. You can learn more here: https://t.co/QLp7JBG6L8. If your order was late, contact us for options: https://t.co/EKXRLsnxJu ^AF",
+    "retrieved_evidence": [
+      "113724",
+      "205035",
+      "114441"
+    ],
+    "model_output": {
+      "intent": "delivery_delay_tracking",
+      "intent_confidence": 0.3986,
+      "response": "I understand your concern. Intent classification confidence (0.40) is below threshold (0.5). I am transferring your request to a specialist support representative for direct assistance.",
+      "decision": "ESCALATE",
+      "escalation_reason": "Intent classification confidence (0.40) is below threshold (0.5).",
+      "evidence_ids": [
+        "113724",
+        "205035",
+        "114441"
+      ]
+    },
+    "expected_behavior": {
+      "expected_intent": "delivery_delay_tracking",
+      "expected_decision": "auto_handle"
+    },
+    "why_it_failed": "Model predicted intent 'delivery_delay_tracking' with decision 'ESCALATE', whereas ground truth was intent 'delivery_delay_tracking' with decision 'auto_handle'.",
+    "hypothesis": "Keyword ambiguity and dense vector space overlap between delivery delay inquiries and payment refund requests.",
+    "potential_fix": "Add fine-grained n-gram phrase regex patterns and fine-tune cross-encoder threshold on financial refund intent boundaries."
+  },
+  {
+    "failure_id": "fail_04",
+    "failure_mode": "Incorrect Escalation Decision",
+    "customer_input": "@301078 We expect your item to arrive by the delivery date given. Please keep us updated. ^VS",
+    "retrieved_evidence": [
+      "291388",
+      "237476",
+      "179636"
+    ],
+    "model_output": {
+      "intent": "delivery_delay_tracking",
+      "intent_confidence": 0.4704,
+      "response": "I understand your concern. Intent classification confidence (0.47) is below threshold (0.5). I am transferring your request to a specialist support representative for direct assistance.",
+      "decision": "ESCALATE",
+      "escalation_reason": "Intent classification confidence (0.47) is below threshold (0.5).",
+      "evidence_ids": [
+        "291388",
+        "237476",
+        "179636"
+      ]
+    },
+    "expected_behavior": {
+      "expected_intent": "delivery_delay_tracking",
+      "expected_decision": "auto_handle"
+    },
+    "why_it_failed": "Model predicted intent 'delivery_delay_tracking' with decision 'ESCALATE', whereas ground truth was intent 'delivery_delay_tracking' with decision 'auto_handle'.",
+    "hypothesis": "Keyword ambiguity and dense vector space overlap between delivery delay inquiries and payment refund requests.",
+    "potential_fix": "Add fine-grained n-gram phrase regex patterns and fine-tune cross-encoder threshold on financial refund intent boundaries."
+  },
+  {
+    "failure_id": "fail_05",
+    "failure_mode": "Incorrect Escalation Decision",
+    "customer_input": "@665521 I\u2019m sorry about the delay regarding the refund. Have you escalated this to our support team here: https://t.co/vlvfJr4nN9 ? ^SB",
+    "retrieved_evidence": [
+      "352771",
+      "244074",
+      "317268"
+    ],
+    "model_output": {
+      "intent": "delivery_delay_tracking",
+      "intent_confidence": 0.2364,
+      "response": "I understand your concern. Intent classification confidence (0.24) is below threshold (0.5). I am transferring your request to a specialist support representative for direct assistance.",
+      "decision": "ESCALATE",
+      "escalation_reason": "Intent classification confidence (0.24) is below threshold (0.5).",
+      "evidence_ids": [
+        "352771",
+        "244074",
+        "317268"
+      ]
+    },
+    "expected_behavior": {
+      "expected_intent": "delivery_delay_tracking",
+      "expected_decision": "auto_handle"
+    },
+    "why_it_failed": "Model predicted intent 'delivery_delay_tracking' with decision 'ESCALATE', whereas ground truth was intent 'delivery_delay_tracking' with decision 'auto_handle'.",
+    "hypothesis": "Keyword ambiguity and dense vector space overlap between delivery delay inquiries and payment refund requests.",
+    "potential_fix": "Add fine-grained n-gram phrase regex patterns and fine-tune cross-encoder threshold on financial refund intent boundaries."
+  }
+]

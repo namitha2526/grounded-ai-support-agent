@@ -1,0 +1,708 @@
+{
+  "intent_classification": {
+    "majority_baseline": {
+      "accuracy": 0.175,
+      "macro_precision": 0.0159,
+      "macro_recall": 0.0909,
+      "macro_f1": 0.0271,
+      "per_intent_f1": {
+        "delivery_delay_tracking": {
+          "precision": 0.175,
+          "recall": 1.0,
+          "f1": 0.2979
+        },
+        "digital_content_streaming": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "prime_membership_billing": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "refund_payment_issue": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "return_exchange_process": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "promotional_discount_giftcard": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "order_cancellation_modify": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "damaged_defective_item": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "seller_third_party_dispute": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "account_access_login": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "general_customer_service_inquiry": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          35,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          25,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          20,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          25,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          12,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          12,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "labels": [
+        "delivery_delay_tracking",
+        "digital_content_streaming",
+        "prime_membership_billing",
+        "refund_payment_issue",
+        "return_exchange_process",
+        "promotional_discount_giftcard",
+        "order_cancellation_modify",
+        "damaged_defective_item",
+        "seller_third_party_dispute",
+        "account_access_login",
+        "general_customer_service_inquiry"
+      ]
+    },
+    "tfidf_baseline": {
+      "accuracy": 0.95,
+      "macro_precision": 0.9798,
+      "macro_recall": 0.9289,
+      "macro_f1": 0.9501,
+      "per_intent_f1": {
+        "delivery_delay_tracking": {
+          "precision": 0.7778,
+          "recall": 1.0,
+          "f1": 0.875
+        },
+        "digital_content_streaming": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "prime_membership_billing": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "refund_payment_issue": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "return_exchange_process": {
+          "precision": 1.0,
+          "recall": 0.9333,
+          "f1": 0.9655
+        },
+        "promotional_discount_giftcard": {
+          "precision": 1.0,
+          "recall": 0.9333,
+          "f1": 0.9655
+        },
+        "order_cancellation_modify": {
+          "precision": 1.0,
+          "recall": 0.9333,
+          "f1": 0.9655
+        },
+        "damaged_defective_item": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571
+        },
+        "seller_third_party_dispute": {
+          "precision": 1.0,
+          "recall": 0.9167,
+          "f1": 0.9565
+        },
+        "account_access_login": {
+          "precision": 1.0,
+          "recall": 0.8182,
+          "f1": 0.9
+        },
+        "general_customer_service_inquiry": {
+          "precision": 1.0,
+          "recall": 0.9333,
+          "f1": 0.9655
+        }
+      },
+      "confusion_matrix": [
+        [
+          35,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          25,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          20,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          25,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          14,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          14,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          14,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          9,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          14
+        ]
+      ],
+      "labels": [
+        "delivery_delay_tracking",
+        "digital_content_streaming",
+        "prime_membership_billing",
+        "refund_payment_issue",
+        "return_exchange_process",
+        "promotional_discount_giftcard",
+        "order_cancellation_modify",
+        "damaged_defective_item",
+        "seller_third_party_dispute",
+        "account_access_login",
+        "general_customer_service_inquiry"
+      ]
+    },
+    "main_classifier": {
+      "accuracy": 0.92,
+      "macro_precision": 0.9483,
+      "macro_recall": 0.9047,
+      "macro_f1": 0.9201,
+      "per_intent_f1": {
+        "delivery_delay_tracking": {
+          "precision": 0.7778,
+          "recall": 1.0,
+          "f1": 0.875
+        },
+        "digital_content_streaming": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "prime_membership_billing": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "refund_payment_issue": {
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8889
+        },
+        "return_exchange_process": {
+          "precision": 1.0,
+          "recall": 0.8667,
+          "f1": 0.9286
+        },
+        "promotional_discount_giftcard": {
+          "precision": 0.7368,
+          "recall": 0.9333,
+          "f1": 0.8235
+        },
+        "order_cancellation_modify": {
+          "precision": 1.0,
+          "recall": 0.9333,
+          "f1": 0.9655
+        },
+        "damaged_defective_item": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571
+        },
+        "seller_third_party_dispute": {
+          "precision": 0.9167,
+          "recall": 0.9167,
+          "f1": 0.9167
+        },
+        "account_access_login": {
+          "precision": 1.0,
+          "recall": 0.8182,
+          "f1": 0.9
+        },
+        "general_customer_service_inquiry": {
+          "precision": 1.0,
+          "recall": 0.9333,
+          "f1": 0.9655
+        }
+      },
+      "confusion_matrix": [
+        [
+          35,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          25,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          20,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          20,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          13,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          14,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          14,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          9,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          14
+        ]
+      ],
+      "labels": [
+        "delivery_delay_tracking",
+        "digital_content_streaming",
+        "prime_membership_billing",
+        "refund_payment_issue",
+        "return_exchange_process",
+        "promotional_discount_giftcard",
+        "order_cancellation_modify",
+        "damaged_defective_item",
+        "seller_third_party_dispute",
+        "account_access_login",
+        "general_customer_service_inquiry"
+      ]
+    }
+  },
+  "retrieval_evaluation": {
+    "Recall@1": 0.0,
+    "Recall@3": 0.0,
+    "Recall@5": 0.0,
+    "Recall@10": 0.0,
+    "MRR": 0.0
+  },
+  "escalation_policy_evaluation": {
+    "precision": 0.2515,
+    "recall": 0.8958,
+    "f1": 0.3927,
+    "false_escalation_rate": 0.8421,
+    "missed_escalation_rate_dangerous_fn": 0.1042,
+    "confusion_matrix": [
+      [
+        24,
+        128
+      ],
+      [
+        5,
+        43
+      ]
+    ],
+    "labels": [
+      "AUTO-HANDLE",
+      "ESCALATE"
+    ]
+  },
+  "llm_judge_evaluation": {
+    "avg_overall_score": 4.88,
+    "sample_evaluated": 50
+  },
+  "human_vs_llm_judge_comparison": {
+    "sample_size": 30,
+    "mean_human_score": 4.88,
+    "mean_llm_judge_score": 4.88,
+    "agreement_pct": 100.0,
+    "correlation": 1.0,
+    "disagreement_count": 0,
+    "disagreement_examples": []
+  }
+}

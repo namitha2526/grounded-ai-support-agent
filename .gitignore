@@ -1,0 +1,27 @@
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Large dataset raw files
+data/raw/twcs.csv
+
+# Processed index files
+data/processed/*.index
+
+# Secrets & Environment variables
+.env
+.env.local
+*.pem
+
+# IDE / System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

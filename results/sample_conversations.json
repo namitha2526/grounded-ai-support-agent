@@ -1,0 +1,2222 @@
+{
+  "AmazonHelp": [
+    {
+      "conversation_id": "272",
+      "brand": "AmazonHelp",
+      "turn_count": 7,
+      "resolution_status": "likely_resolved",
+      "turns": [
+        {
+          "tweet_id": "269",
+          "author": "AmazonHelp",
+          "role": "brand",
+          "created_at": "Wed Nov 22 09:23:01 +0000 2017",
+          "text": "@115770 \u3053\u3093\u306b\u3061\u306f\u3001\u30a2\u30de\u30be\u30f3\u516c\u5f0f\u3067\u3059\u3002Fire TV Stick\u304c\u898b\u308c\u306a\u3044\u3068\u3044\u3046\u306e\u306f\u3001\u3069\u306e\u3088\u3046\u306a\u72b6\u6cc1\u3067\u3057\u3087\u3046\u304b\u3002\u4e00\u822c\u7684\u306a\u30c8\u30e9\u30d6\u30eb\u30b7\u30e5\u30fc\u30c6\u30a3\u30f3\u30b0\u3092\u8a18\u8f09\u3057\u305f\u30d8\u30eb\u30d7\u304c\u3054\u3056\u3044\u307e\u3059\u306e\u3067\u3001\u3054\u53c2\u7167\u304f\u3060\u3055\u3044\u3002https://t.co/2pbG55qJ7h ET"
+        },
+        {
+          "tweet_id": "270",
+          "author": "115770",
+          "role": "customer",
+          "created_at": "Wed Nov 22 09:24:30 +0000 2017",
+          "text": "@AmazonHelp \u3042\u308a\u304c\u3068\u3046\u3054\u3056\u3044\u307e\u3059\u3002\n\u4eca\u3001\u96fb\u8a71\u3067\u4e3b\u4eba\u304c\u5bfe\u5fdc\u3057\u3066\u3044\u305f\u3060\u3044\u3066\u307e\u3059\u3002"
+        },
+        {
+          "tweet_id": "271",
+          "author": "115770",
+          "role": "customer",
+          "created_at": "Wed Nov 22 09:30:36 +0000 2017",
+          "text": "@AmazonHelp \u96fb\u8a71\u3067\u5bfe\u5fdc\u3057\u3066\u3082\u3089\u3044\u307e\u3057\u305f\u304c\u6539\u826f\u3055\u308c\u307e\u305b\u3093\u3067\u3057\u305f\u3002\n\u4fdd\u8a3c\u671f\u9593\u3082\u904e\u304e\u3066\u308b\u306e\u3067\u8cb7\u3044\u76f4\u3057\u306b\u306a\u308b\u3093\u3067\u3057\u3087\u3046\u306d\u3002"
+        },
+        {
+          "tweet_id": "272",
+          "author": "115770",
+          "role": "customer",
+          "created_at": "Wed Nov 22 09:14:39 +0000 2017",
+          "text": "amazon\u306efireTVstick\u304c\u898b\u308c\u306a\u3044\ud83d\ude22"
+        },
+        {
+          "tweet_id": "273",
+          "author": "AmazonHelp",
+          "role": "brand",
+          "created_at": "Wed Nov 22 09:40:27 +0000 2017",
+          "text": "@115770 \u30ab\u30b9\u30bf\u30de\u30fc\u30b5\u30fc\u30d3\u30b9\u306b\u3066\u304a\u554f\u3044\u5408\u308f\u305b\u6e08\u307f\u3068\u306e\u3053\u3068\u3067\u3001\u304a\u624b\u6570\u3092\u304a\u304b\u3051\u3044\u305f\u3057\u307e\u3057\u305f\u3002\u30ea\u30d7\u30e9\u30a4\u3044\u305f\u3060\u304d\u3042\u308a\u304c\u3068\u3046\u3054\u3056\u3044\u307e\u3057\u305f\u3002ET"
+        },
+        {
+          "tweet_id": "274",
+          "author": "115770",
+          "role": "customer",
+          "created_at": "Wed Nov 22 09:44:04 +0000 2017",
+          "text": "@AmazonHelp \u3053\u3061\u3089\u3053\u305d\u3042\u308a\u304c\u3068\u3046\u3054\u3056\u3044\u307e\u3057\u305f\u3002"
+        },
+        {
+          "tweet_id": "275",
+          "author": "AmazonHelp",
+          "role": "brand",
+          "created_at": "Wed Nov 22 10:06:26 +0000 2017",
+          "text": "@115770 \u6050\u308c\u5165\u308a\u307e\u3059\u3002\u81f3\u3089\u306a\u3044\u70b9\u3082\u591a\u3005\u3042\u308b\u304b\u3068\u306f\u5b58\u3058\u307e\u3059\u304c\u3001\u4eca\u5f8c\u3068\u3082\u3069\u3046\u305e\u3088\u308d\u3057\u304f\u304a\u9858\u3044\u3057\u307e\u3059\u3002ET"
+        }
+      ]
+    },
+    {
+      "conversation_id": "617",
+      "brand": "AmazonHelp",
+      "turn_count": 5,
+      "resolution_status": "unresolved",
+      "turns": [
+        {
+          "tweet_id": "615",
+          "author": "AmazonHelp",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:29:00 +0000 2017",
+          "text": "@115820 I'm sorry we've let you down! Without providing any personal information, will you describe the issue? We'd love to help. ^TN"
+        },
+        {
+          "tweet_id": "616",
+          "author": "115820",
+          "role": "customer",
+          "created_at": "Tue Oct 31 23:22:08 +0000 2017",
+          "text": "@AmazonHelp 3 different people have given 3 different answers and I still don't have my order. Says delivered Saturday, was not, I was home all day"
+        },
+        {
+          "tweet_id": "617",
+          "author": "115820",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:16:32 +0000 2017",
+          "text": "Way to drop the ball on customer service @115821 so pissed right now!"
+        },
+        {
+          "tweet_id": "618",
+          "author": "AmazonHelp",
+          "role": "brand",
+          "created_at": "Tue Oct 31 23:28:00 +0000 2017",
+          "text": "@115820 We'd like to take a further look into this with you! Please reach us by phone or chat here: https://t.co/hApLpMlfHN ^AG"
+        },
+        {
+          "tweet_id": "619",
+          "author": "115820",
+          "role": "customer",
+          "created_at": "Tue Oct 31 23:32:26 +0000 2017",
+          "text": "@AmazonHelp I frankly don't have the patience for another chat with your \"customer service\" people today."
+        }
+      ]
+    },
+    {
+      "conversation_id": "624",
+      "brand": "AmazonHelp",
+      "turn_count": 4,
+      "resolution_status": "likely_resolved",
+      "turns": [
+        {
+          "tweet_id": "622",
+          "author": "AmazonHelp",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:28:00 +0000 2017",
+          "text": "@115824 Hi, wir erhalten die Filme/Serien so vom jeweiligen Studio. Gebe ich aber direkt als Feedback dorthin weiter. Gru\u00df ^JS"
+        },
+        {
+          "tweet_id": "623",
+          "author": "115824",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:32:07 +0000 2017",
+          "text": "@AmazonHelp Okay, danke f\u00fcr die Info"
+        },
+        {
+          "tweet_id": "624",
+          "author": "115824",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:12:37 +0000 2017",
+          "text": "@115825 also, beim Addams Family-Film in Prime sind Bild und Ton nicht wirklich synchron. Wie kommt's?"
+        },
+        {
+          "tweet_id": "625",
+          "author": "AmazonHelp",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:34:32 +0000 2017",
+          "text": "@115824 Wir haben zu danken. Sch\u00f6nen Abend noch. ^JS"
+        }
+      ]
+    }
+  ],
+  "AppleSupport": [
+    {
+      "conversation_id": "700",
+      "brand": "AppleSupport",
+      "turn_count": 5,
+      "resolution_status": "unresolved",
+      "turns": [
+        {
+          "tweet_id": "696",
+          "author": "AppleSupport",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:27:49 +0000 2017",
+          "text": "@115854 We're here for you. Which version of the iOS are you running? Check from Settings > General > About."
+        },
+        {
+          "tweet_id": "697",
+          "author": "115854",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:31:23 +0000 2017",
+          "text": "@AppleSupport The newest update. I\ufe0f made sure to download it yesterday."
+        },
+        {
+          "tweet_id": "698",
+          "author": "115854",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:17:40 +0000 2017",
+          "text": "@AppleSupport https://t.co/NV0yucs0lB"
+        },
+        {
+          "tweet_id": "699",
+          "author": "AppleSupport",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:36:27 +0000 2017",
+          "text": "@115854 Lets take a closer look into this issue. Select the following link to join us in a DM and we'll go from there. https://t.co/GDrqU22YpT"
+        },
+        {
+          "tweet_id": "700",
+          "author": "115854",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:16:56 +0000 2017",
+          "text": "@AppleSupport why are my I\ufe0f\u2019s changing not showing up correctly on any of my social media platforms? https://t.co/GyRvpyVnkE"
+        }
+      ]
+    },
+    {
+      "conversation_id": "711",
+      "brand": "AppleSupport",
+      "turn_count": 11,
+      "resolution_status": "unknown",
+      "turns": [
+        {
+          "tweet_id": "701",
+          "author": "AppleSupport",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:26:49 +0000 2017",
+          "text": "@115855 Let's go to DM for the next steps. DM us here: https://t.co/GDrqU22YpT"
+        },
+        {
+          "tweet_id": "702",
+          "author": "115855",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:11:31 +0000 2017",
+          "text": "@AppleSupport Tried resetting my settings .. restarting my phone .. all that"
+        },
+        {
+          "tweet_id": "703",
+          "author": "AppleSupport",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:09:52 +0000 2017",
+          "text": "@115855 Any steps tried since it started last night?"
+        },
+        {
+          "tweet_id": "704",
+          "author": "115855",
+          "role": "customer",
+          "created_at": "Tue Oct 31 21:59:17 +0000 2017",
+          "text": "@AppleSupport This is what it looks like https://t.co/XCQU2l4xUB"
+        },
+        {
+          "tweet_id": "705",
+          "author": "AppleSupport",
+          "role": "brand",
+          "created_at": "Tue Oct 31 21:57:00 +0000 2017",
+          "text": "@115855 That's great it has iOS 11.1 as we can rule out being outdated. Any steps tried since this started? Do you recall when it started?"
+        },
+        {
+          "tweet_id": "706",
+          "author": "115855",
+          "role": "customer",
+          "created_at": "Tue Oct 31 21:58:48 +0000 2017",
+          "text": "@AppleSupport Last night"
+        },
+        {
+          "tweet_id": "707",
+          "author": "115855",
+          "role": "customer",
+          "created_at": "Tue Oct 31 21:48:51 +0000 2017",
+          "text": "@AppleSupport I\ufe0f have an iPhone 7 Plus and yes I\ufe0f do"
+        },
+        {
+          "tweet_id": "708",
+          "author": "AppleSupport",
+          "role": "brand",
+          "created_at": "Tue Oct 31 21:43:15 +0000 2017",
+          "text": "@115855 We'd like to look into this with you. Which model do you have and is iOS 11.1 installed? Any steps tried so far?"
+        },
+        {
+          "tweet_id": "709",
+          "author": "115855",
+          "role": "customer",
+          "created_at": "Tue Oct 31 21:34:45 +0000 2017",
+          "text": "@AppleSupport I\ufe0f need answers because it\u2019s annoying \ud83d\ude43"
+        },
+        {
+          "tweet_id": "710",
+          "author": "115855",
+          "role": "customer",
+          "created_at": "Tue Oct 31 21:29:50 +0000 2017",
+          "text": "Why are my I\u2019s question marks ?"
+        },
+        {
+          "tweet_id": "711",
+          "author": "115855",
+          "role": "customer",
+          "created_at": "Tue Oct 31 21:29:22 +0000 2017",
+          "text": "What is up with this \u201c I\ufe0f \u201c"
+        }
+      ]
+    },
+    {
+      "conversation_id": "714",
+      "brand": "AppleSupport",
+      "turn_count": 3,
+      "resolution_status": "unresolved",
+      "turns": [
+        {
+          "tweet_id": "712",
+          "author": "AppleSupport",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:26:29 +0000 2017",
+          "text": "@115856 Hey, let's work together to figure out what's going on. Meet us in DM and we'll continue from there. https://t.co/GDrqU22YpT"
+        },
+        {
+          "tweet_id": "713",
+          "author": "115856",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:35:17 +0000 2017",
+          "text": "@AppleSupport Just sent you all my DM"
+        },
+        {
+          "tweet_id": "714",
+          "author": "115856",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:19:32 +0000 2017",
+          "text": "Hey @AppleSupport and anyone else who upgraded to ios11.1, are y\u2019all having issues with capital \u201cI\ufe0f\u201d in the Mail app? As it puts in \u201cA\u201d?"
+        }
+      ]
+    }
+  ],
+  "Uber_Support": [
+    {
+      "conversation_id": "771",
+      "brand": "Uber_Support",
+      "turn_count": 4,
+      "resolution_status": "unknown",
+      "turns": [
+        {
+          "tweet_id": "768",
+          "author": "Uber_Support",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:28:17 +0000 2017",
+          "text": "@115872 Happy to follow up! Contact us via https://t.co/1xM0TILvAI so we can connect."
+        },
+        {
+          "tweet_id": "769",
+          "author": "115872",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:30:07 +0000 2017",
+          "text": "@Uber_Support Already did that was told we requested to dropped off somewhere different which is completely false."
+        },
+        {
+          "tweet_id": "770",
+          "author": "Uber_Support",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:31:08 +0000 2017",
+          "text": "@115872 We apologize for the trouble! Send us a DM with your email address and we'll connect."
+        },
+        {
+          "tweet_id": "771",
+          "author": "115872",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:12:00 +0000 2017",
+          "text": "@115873 you need to correct false charges from a trip in Lexington KY on Saturday. I want my $13 back #lyingdriver #theft"
+        }
+      ]
+    },
+    {
+      "conversation_id": "782",
+      "brand": "Uber_Support",
+      "turn_count": 5,
+      "resolution_status": "unknown",
+      "turns": [
+        {
+          "tweet_id": "778",
+          "author": "Uber_Support",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:17:41 +0000 2017",
+          "text": "@115878 We have received your DM and will follow up with you there."
+        },
+        {
+          "tweet_id": "779",
+          "author": "115878",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:18:07 +0000 2017",
+          "text": "@Uber_Support @115879 wouldn't do this to me \ud83d\ude14"
+        },
+        {
+          "tweet_id": "780",
+          "author": "115878",
+          "role": "customer",
+          "created_at": "Tue Oct 31 21:59:34 +0000 2017",
+          "text": "@Uber_Support Why is there no phone number ?? I'm literally stranded and now I have to wait for an automated reply this is ridiculous"
+        },
+        {
+          "tweet_id": "781",
+          "author": "Uber_Support",
+          "role": "brand",
+          "created_at": "Tue Oct 31 21:49:36 +0000 2017",
+          "text": "@115878 We're sorry to hear this was your experience. Can you send us a DM with your email address so we can connect?"
+        },
+        {
+          "tweet_id": "782",
+          "author": "115878",
+          "role": "customer",
+          "created_at": "Tue Oct 31 21:40:20 +0000 2017",
+          "text": "Literally stranded because of @115873 and because there is no support phone number I have to wait from a message from @Uber_Support Smh \ud83e\udd26\ud83c\udffe\u200d\u2642\ufe0f"
+        }
+      ]
+    },
+    {
+      "conversation_id": "1794",
+      "brand": "Uber_Support",
+      "turn_count": 4,
+      "resolution_status": "unknown",
+      "turns": [
+        {
+          "tweet_id": "1792",
+          "author": "Uber_Support",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:41:33 +0000 2017",
+          "text": "@116108 Here to help! Send us a note via https://t.co/xMxswVLBKT so our team can connect."
+        },
+        {
+          "tweet_id": "1793",
+          "author": "116108",
+          "role": "customer",
+          "created_at": "Tue Oct 31 23:46:02 +0000 2017",
+          "text": "@Uber_Support I did. No response."
+        },
+        {
+          "tweet_id": "1794",
+          "author": "116108",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:18:04 +0000 2017",
+          "text": "@115873 wtf is this.. every time I try to use the app it gives me this crap https://t.co/sp7kMe0ogA"
+        },
+        {
+          "tweet_id": "1795",
+          "author": "Uber_Support",
+          "role": "brand",
+          "created_at": "Tue Oct 31 23:49:04 +0000 2017",
+          "text": "@116108 We're here to help! Send us a DM with your email address so we can follow up."
+        }
+      ]
+    }
+  ],
+  "Tesco": [
+    {
+      "conversation_id": "789",
+      "brand": "Tesco",
+      "turn_count": 5,
+      "resolution_status": "resolved",
+      "turns": [
+        {
+          "tweet_id": "785",
+          "author": "Tesco",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:18:58 +0000 2017",
+          "text": "@115881 Hi Cade, thanks so much for sending that over. I have sent an email to the Store Manager to look into this for you. 1/2"
+        },
+        {
+          "tweet_id": "786",
+          "author": "115881",
+          "role": "customer",
+          "created_at": "Tue Oct 31 20:29:25 +0000 2017",
+          "text": "@Tesco Tall lady 6ft, slim, was on the till about 15:10, think she had blonde hair. She served the guy after knowing he didn\u2019t queue up like others"
+        },
+        {
+          "tweet_id": "787",
+          "author": "Tesco",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:18:59 +0000 2017",
+          "text": "@115881 However, I'd still like to log this for you. Can you send us your full name, postcode & address and email please? Thanks - Josh 2/2 https://t.co/py5Z991Bme"
+        },
+        {
+          "tweet_id": "788",
+          "author": "Tesco",
+          "role": "brand",
+          "created_at": "Tue Oct 31 19:47:00 +0000 2017",
+          "text": "@115881 Hi Cade, what was my colleagues name? Can you give a description? When were you in our store? - Nick"
+        },
+        {
+          "tweet_id": "789",
+          "author": "115881",
+          "role": "customer",
+          "created_at": "Tue Oct 31 18:02:11 +0000 2017",
+          "text": "@Tesco 3/3 on the wrong which I really don\u2019t appreciate. This needs to be investigate and I was simply queuing to pay and the guy pushed in\ud83d\ude21"
+        }
+      ]
+    },
+    {
+      "conversation_id": "1819",
+      "brand": "Tesco",
+      "turn_count": 8,
+      "resolution_status": "unresolved",
+      "turns": [
+        {
+          "tweet_id": "1815",
+          "author": "Tesco",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:40:23 +0000 2017",
+          "text": "@116115 Hi James, would you be able to let me know how many bottles of lemonade were in stock at the time you were there? Thanks - Callum"
+        },
+        {
+          "tweet_id": "1816",
+          "author": "116115",
+          "role": "customer",
+          "created_at": "Tue Oct 31 21:26:38 +0000 2017",
+          "text": "@116116 @Tesco https://t.co/OOFePDl9eC"
+        },
+        {
+          "tweet_id": "1818",
+          "author": "116116",
+          "role": "customer",
+          "created_at": "Tue Oct 31 21:21:32 +0000 2017",
+          "text": "@116115 @Tesco \ud83d\ude02\ud83d\ude02\ud83d\ude44"
+        },
+        {
+          "tweet_id": "1819",
+          "author": "116115",
+          "role": "customer",
+          "created_at": "Tue Oct 31 21:14:03 +0000 2017",
+          "text": "Ay @Tesco what\u2019s your policy on bottles of lemonade? 6 bottle max is a bit of a joke am thirsty"
+        },
+        {
+          "tweet_id": "1820",
+          "author": "759373",
+          "role": "customer",
+          "created_at": "Tue Oct 31 21:19:17 +0000 2017",
+          "text": "@116115 @Tesco Think it\u2019s that for anything now yeno, we can\u2019t even get our limes from there now"
+        },
+        {
+          "tweet_id": "2983614",
+          "author": "Tesco",
+          "role": "brand",
+          "created_at": "Tue Oct 31 21:24:38 +0000 2017",
+          "text": "@116115 Hi James, not sure what you mean by this can you please elaborate on this for me so I can help? Thanks - Marian"
+        },
+        {
+          "tweet_id": "2983615",
+          "author": "116115",
+          "role": "customer",
+          "created_at": "Tue Oct 31 21:25:46 +0000 2017",
+          "text": "@Tesco What\u2019s the max amount of products you can buy at any one time? Just tried to buy 20 bottles of lemonade and got told 6 per person"
+        },
+        {
+          "tweet_id": "2983616",
+          "author": "116115",
+          "role": "customer",
+          "created_at": "Tue Oct 31 21:20:00 +0000 2017",
+          "text": "@759373 @Tesco @sainsburys you gunna supply us?"
+        }
+      ]
+    },
+    {
+      "conversation_id": "1823",
+      "brand": "Tesco",
+      "turn_count": 6,
+      "resolution_status": "likely_resolved",
+      "turns": [
+        {
+          "tweet_id": "1821",
+          "author": "Tesco",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:37:54 +0000 2017",
+          "text": "@116117 Finally could you please send me the bottom most row of digits from your receipt. - Nick 3/3"
+        },
+        {
+          "tweet_id": "1822",
+          "author": "116117",
+          "role": "customer",
+          "created_at": "Wed Nov 01 14:42:32 +0000 2017",
+          "text": "@Tesco Honestly, I don\u2019t care that much. You should just know that all 6 sausages ended up in the bin"
+        },
+        {
+          "tweet_id": "1823",
+          "author": "116117",
+          "role": "customer",
+          "created_at": "Tue Oct 31 21:10:48 +0000 2017",
+          "text": "@Tesco thought you\u2019d like to know: these sausages I purchased from you taste awful. Ruined my sausage and mash dinner, I just had mash! https://t.co/xBRP0FxHks"
+        },
+        {
+          "tweet_id": "1824",
+          "author": "Tesco",
+          "role": "brand",
+          "created_at": "Wed Nov 01 17:03:50 +0000 2017",
+          "text": "@116117 Hi Rhys, thanks for letting us know. I've log this feed back anonymously. Thanks, James."
+        },
+        {
+          "tweet_id": "1825",
+          "author": "Tesco",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:37:50 +0000 2017",
+          "text": "@116117 Hi Rhys, I'm really sorry you've not had a stellar time with our Mor range, I'd like to get an internal log of this 1/3"
+        },
+        {
+          "tweet_id": "1826",
+          "author": "Tesco",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:37:53 +0000 2017",
+          "text": "@116117 To do so could you please send me your name, address and postcode? I'll also need the barcode and supplier code (SC1234) from the box 2/3"
+        }
+      ]
+    }
+  ],
+  "AmericanAir": [
+    {
+      "conversation_id": "1000",
+      "brand": "AmericanAir",
+      "turn_count": 5,
+      "resolution_status": "unresolved",
+      "turns": [
+        {
+          "tweet_id": "996",
+          "author": "AmericanAir",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:27:30 +0000 2017",
+          "text": "@115904 We'll be sure to pass along your kind words! #AATeam"
+        },
+        {
+          "tweet_id": "997",
+          "author": "115904",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:24:57 +0000 2017",
+          "text": "@AmericanAir Erica on the lax team is amazing give her a raise ty"
+        },
+        {
+          "tweet_id": "998",
+          "author": "AmericanAir",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:12:14 +0000 2017",
+          "text": "@115904 Our apologies for the delay in responding to you. Have you made it to LAX? Let us know if you still need assistance."
+        },
+        {
+          "tweet_id": "999",
+          "author": "115904",
+          "role": "customer",
+          "created_at": "Tue Oct 31 21:47:45 +0000 2017",
+          "text": "@AmericanAir Could you have someone on your lax team available to guide me to my gate ASAP"
+        },
+        {
+          "tweet_id": "1000",
+          "author": "115904",
+          "role": "customer",
+          "created_at": "Tue Oct 31 21:46:51 +0000 2017",
+          "text": "@AmericanAir have a flight at 330pm (45mins) I\u2019m almost to Lax. I\u2019m legally blind and didn\u2019t know where to let you know I need assistance."
+        }
+      ]
+    },
+    {
+      "conversation_id": "1005",
+      "brand": "AmericanAir",
+      "turn_count": 4,
+      "resolution_status": "likely_resolved",
+      "turns": [
+        {
+          "tweet_id": "1003",
+          "author": "AmericanAir",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:22:37 +0000 2017",
+          "text": "@115906 This is a great option for customers who want to share miles and it's cheaper than having to purchase them."
+        },
+        {
+          "tweet_id": "1004",
+          "author": "115906",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:24:48 +0000 2017",
+          "text": "@AmericanAir Right, but I earned those. I also shouldn\u2019t have to pay to pass them to my own spouse. You need to change your program."
+        },
+        {
+          "tweet_id": "1005",
+          "author": "115906",
+          "role": "customer",
+          "created_at": "Tue Oct 31 21:51:37 +0000 2017",
+          "text": "I\u2019m sorry, what? It\u2019s going to COST me $50 to transfer 4,000 AA Advantage points to my spouse? @AmericanAir this is ridiculous!!"
+        },
+        {
+          "tweet_id": "1006",
+          "author": "AmericanAir",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:44:51 +0000 2017",
+          "text": "@115906 We're sorry for your frustration."
+        }
+      ]
+    },
+    {
+      "conversation_id": "1922",
+      "brand": "AmericanAir",
+      "turn_count": 13,
+      "resolution_status": "unresolved",
+      "turns": [
+        {
+          "tweet_id": "1920",
+          "author": "AmericanAir",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:43:15 +0000 2017",
+          "text": "@116144 We're sorry for any difficulties that you've experienced. Please contact our Web Technical Support folks at 800-222-2377."
+        },
+        {
+          "tweet_id": "1921",
+          "author": "116144",
+          "role": "customer",
+          "created_at": "Tue Oct 31 23:03:53 +0000 2017",
+          "text": "@AmericanAir already did...changed browsers, did all my techie tricks and still can't make a reservation after 1 hour!!"
+        },
+        {
+          "tweet_id": "1922",
+          "author": "116144",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:20:27 +0000 2017",
+          "text": "Trying to book a flight on @AmericanAir and an error comes up: System having trouble. Anyone else having problem?"
+        },
+        {
+          "tweet_id": "1923",
+          "author": "AmericanAir",
+          "role": "brand",
+          "created_at": "Tue Oct 31 23:24:55 +0000 2017",
+          "text": "@116144 They'll be more than happy to walk you through it and help with the booking process."
+        },
+        {
+          "tweet_id": "1924",
+          "author": "116144",
+          "role": "customer",
+          "created_at": "Tue Oct 31 23:25:46 +0000 2017",
+          "text": "@AmericanAir been on phone and hold for past 45 mins. looking bleak"
+        },
+        {
+          "tweet_id": "1925",
+          "author": "116144",
+          "role": "customer",
+          "created_at": "Tue Oct 31 23:32:34 +0000 2017",
+          "text": "@AmericanAir ........still....on....hold.....they made the booking. I am trying to pay.....so #frustrating."
+        },
+        {
+          "tweet_id": "1926",
+          "author": "AmericanAir",
+          "role": "brand",
+          "created_at": "Tue Oct 31 23:43:02 +0000 2017",
+          "text": "@116144 We're sorry for the long wait. The next available agent will be with you as soon as possible."
+        },
+        {
+          "tweet_id": "1927",
+          "author": "116144",
+          "role": "customer",
+          "created_at": "Tue Oct 31 23:44:08 +0000 2017",
+          "text": "@AmericanAir well now i am told the ticket cost is an additional $200/person to pay....because of the wait....omg"
+        },
+        {
+          "tweet_id": "1928",
+          "author": "AmericanAir",
+          "role": "brand",
+          "created_at": "Tue Oct 31 23:51:47 +0000 2017",
+          "text": "@116144 Fares sell in real time. We're sorry we weren't able to snag the lower fare for you."
+        },
+        {
+          "tweet_id": "1929",
+          "author": "116144",
+          "role": "customer",
+          "created_at": "Tue Oct 31 23:56:05 +0000 2017",
+          "text": "@AmericanAir i don't think it changes within minutes. This is a scam"
+        },
+        {
+          "tweet_id": "1930",
+          "author": "116144",
+          "role": "customer",
+          "created_at": "Wed Nov 01 00:27:21 +0000 2017",
+          "text": "@AmericanAir finally booked and they honored lower fare....that was still available on line"
+        },
+        {
+          "tweet_id": "1931",
+          "author": "AmericanAir",
+          "role": "brand",
+          "created_at": "Wed Nov 01 00:28:29 +0000 2017",
+          "text": "@116144 We're glad our Reservations team was able to help."
+        },
+        {
+          "tweet_id": "1932",
+          "author": "116144",
+          "role": "customer",
+          "created_at": "Wed Nov 01 12:36:33 +0000 2017",
+          "text": "@AmericanAir Me too, but it shouldn't be this hard. Nearly 2 hours."
+        }
+      ]
+    }
+  ],
+  "Delta": [
+    {
+      "conversation_id": "611",
+      "brand": "Delta",
+      "turn_count": 3,
+      "resolution_status": "unresolved",
+      "turns": [
+        {
+          "tweet_id": "609",
+          "author": "Delta",
+          "role": "brand",
+          "created_at": "Sat Aug 06 01:44:03 +0000 2016",
+          "text": "@115818 Glad to check. Pls, DM your confirmation number for assistance. *QB https://t.co/6iDGBJAc2m"
+        },
+        {
+          "tweet_id": "610",
+          "author": "115818",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:11:33 +0000 2017",
+          "text": "@Delta DM sent"
+        },
+        {
+          "tweet_id": "611",
+          "author": "115818",
+          "role": "customer",
+          "created_at": "Sat Aug 06 01:31:50 +0000 2016",
+          "text": "@DELTA i booked my flight using delta amex card. Checking in now & was being charged for baggage"
+        }
+      ]
+    },
+    {
+      "conversation_id": "792",
+      "brand": "Delta",
+      "turn_count": 4,
+      "resolution_status": "likely_resolved",
+      "turns": [
+        {
+          "tweet_id": "790",
+          "author": "Delta",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:27:38 +0000 2017",
+          "text": "@115882 I'm sorry. The earlier flight may not have been available at the time of your scheduled change. *TMT"
+        },
+        {
+          "tweet_id": "791",
+          "author": "115882",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:33:11 +0000 2017",
+          "text": "@Delta I checked daily and flight 1403 was never offered as an option as I most certainly would have made the adjust on my trip."
+        },
+        {
+          "tweet_id": "792",
+          "author": "115882",
+          "role": "customer",
+          "created_at": "Tue Oct 31 21:33:48 +0000 2017",
+          "text": "@Delta why wasn't earlier flight offered when I tried to rebook, not cool at all. Just happened to look at moniter after deplaning."
+        },
+        {
+          "tweet_id": "793",
+          "author": "Delta",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:52:37 +0000 2017",
+          "text": "@115882 My apologies. If that flight never showed up on your search, that would mean it was full. *TMT"
+        }
+      ]
+    },
+    {
+      "conversation_id": "801",
+      "brand": "Delta",
+      "turn_count": 9,
+      "resolution_status": "resolved",
+      "turns": [
+        {
+          "tweet_id": "794",
+          "author": "Delta",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:25:31 +0000 2017",
+          "text": "@115883 Please share additional details about the nature of this technical issue. *AFC"
+        },
+        {
+          "tweet_id": "795",
+          "author": "115883",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:28:50 +0000 2017",
+          "text": "@Delta Via DM?"
+        },
+        {
+          "tweet_id": "796",
+          "author": "115883",
+          "role": "customer",
+          "created_at": "Tue Oct 31 21:18:55 +0000 2017",
+          "text": "@Delta It seems this technical issue still hasn't Ben fixed. Can you look into it again? \ud83d\ude46\ud83c\udffc\u200d\u2642\ufe0f"
+        },
+        {
+          "tweet_id": "797",
+          "author": "Delta",
+          "role": "brand",
+          "created_at": "Tue Oct 31 23:07:41 +0000 2017",
+          "text": "@115883 Please do. *AFC https://t.co/6iDGBJAc2m"
+        },
+        {
+          "tweet_id": "798",
+          "author": "115883",
+          "role": "customer",
+          "created_at": "Wed Nov 01 15:10:21 +0000 2017",
+          "text": "@Delta Just DM'd you with a screenshot and explanation. \ud83d\ude0a"
+        },
+        {
+          "tweet_id": "799",
+          "author": "Delta",
+          "role": "brand",
+          "created_at": "Sun Oct 29 16:56:47 +0000 2017",
+          "text": "@115883 I sincerely apologize, our IT team is diligently working on it, we should have it up and working very soon. *TMC"
+        },
+        {
+          "tweet_id": "800",
+          "author": "115883",
+          "role": "customer",
+          "created_at": "Sun Oct 29 16:59:23 +0000 2017",
+          "text": "@Delta Thanks for the update! I'll check again in an hour or so. #\ud83d\ude80 #FridayismyDiamondqualifyingFlight #\ud83c\udf89"
+        },
+        {
+          "tweet_id": "801",
+          "author": "115883",
+          "role": "customer",
+          "created_at": "Sun Oct 29 15:59:35 +0000 2017",
+          "text": "@Delta The \"change flight\" search option on your website is broken once again. \ud83d\ude11"
+        },
+        {
+          "tweet_id": "798141",
+          "author": "Delta",
+          "role": "brand",
+          "created_at": "Sun Oct 29 17:06:50 +0000 2017",
+          "text": "@115883 You are welcome. *TMC"
+        }
+      ]
+    }
+  ],
+  "SpotifyCares": [
+    {
+      "conversation_id": "855",
+      "brand": "SpotifyCares",
+      "turn_count": 8,
+      "resolution_status": "unknown",
+      "turns": [
+        {
+          "tweet_id": "848",
+          "author": "SpotifyCares",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:28:16 +0000 2017",
+          "text": "@115887 Hmm. Can you try restarting your device by holding the Sleep/Wake + Volume Down buttons for 10 seconds? Keep us posted /LS"
+        },
+        {
+          "tweet_id": "849",
+          "author": "115887",
+          "role": "customer",
+          "created_at": "Tue Oct 31 23:36:20 +0000 2017",
+          "text": "@SpotifyCares doesn\u2019t work and i even tried deleting the app"
+        },
+        {
+          "tweet_id": "850",
+          "author": "115887",
+          "role": "customer",
+          "created_at": "Tue Oct 31 21:41:37 +0000 2017",
+          "text": "@SpotifyCares Premium & when i\ufe0f have it on shuffle it turns off when the song is done and just plays in order and the repeat lights up but doesn\u2019t repeat"
+        },
+        {
+          "tweet_id": "851",
+          "author": "SpotifyCares",
+          "role": "brand",
+          "created_at": "Tue Oct 31 23:39:03 +0000 2017",
+          "text": "@115887 Could you send us a DM with your account's email address? We'll take a look backstage /CH https://t.co/ldFdZRiNAt"
+        },
+        {
+          "tweet_id": "852",
+          "author": "SpotifyCares",
+          "role": "brand",
+          "created_at": "Tue Oct 31 21:04:13 +0000 2017",
+          "text": "@115887 Thanks. Just to be sure, are you Free or Premium? Also, can you give us more info on what happens when you try using it? /CB"
+        },
+        {
+          "tweet_id": "853",
+          "author": "115887",
+          "role": "customer",
+          "created_at": "Tue Oct 31 19:57:59 +0000 2017",
+          "text": "@SpotifyCares iphone 7+ and i have the most recent update for spotify"
+        },
+        {
+          "tweet_id": "854",
+          "author": "SpotifyCares",
+          "role": "brand",
+          "created_at": "Tue Oct 31 19:36:16 +0000 2017",
+          "text": "@115887 Hey! What device, operating system, and Spotify version are you using? We'll see what we can suggest /CB"
+        },
+        {
+          "tweet_id": "855",
+          "author": "115887",
+          "role": "customer",
+          "created_at": "Tue Oct 31 19:10:51 +0000 2017",
+          "text": "i\u2019m pissed my @115888 shuffle and repeat button just don\u2019t fucking work and i\u2019m getting frustrated"
+        }
+      ]
+    },
+    {
+      "conversation_id": "862",
+      "brand": "SpotifyCares",
+      "turn_count": 7,
+      "resolution_status": "unresolved",
+      "turns": [
+        {
+          "tweet_id": "856",
+          "author": "SpotifyCares",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:25:16 +0000 2017",
+          "text": "@115889 Got it. It's not possible at the moment, but we'll pass on the the suggestion. Could you try reinstalling the app? /PB"
+        },
+        {
+          "tweet_id": "857",
+          "author": "115889",
+          "role": "customer",
+          "created_at": "Wed Nov 01 07:40:06 +0000 2017",
+          "text": "@SpotifyCares Yes, multiple times. No changes. I am Premium User an when @115890 send us users to Spotify there should be a bugfree running App \ud83e\udd28"
+        },
+        {
+          "tweet_id": "858",
+          "author": "115889",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:01:30 +0000 2017",
+          "text": "@SpotifyCares 2/2... and there is no way to manage Albums (recently added e.g.) in the App. It's a mess \ud83d\ude32 https://t.co/RlWuqllt8S"
+        },
+        {
+          "tweet_id": "859",
+          "author": "SpotifyCares",
+          "role": "brand",
+          "created_at": "Wed Nov 01 08:30:40 +0000 2017",
+          "text": "@115889 Sorry to hear that. The Spotify app on Windows Phone is currently in maintenance mode. More info here: https://t.co/KSq4qse4dE /RS"
+        },
+        {
+          "tweet_id": "860",
+          "author": "SpotifyCares",
+          "role": "brand",
+          "created_at": "Tue Oct 31 21:51:22 +0000 2017",
+          "text": "@115889 Hey there! That doesn't sound good. What's happening exactly? Can you let us know the app version you're using? /PB"
+        },
+        {
+          "tweet_id": "861",
+          "author": "115889",
+          "role": "customer",
+          "created_at": "Tue Oct 31 21:58:11 +0000 2017",
+          "text": "@SpotifyCares Version is 5.2.4.0. 7 of 10 App starts it says \"Audio device could not start...\". Phone restart solved it till a few hours later.. 1/2"
+        },
+        {
+          "tweet_id": "862",
+          "author": "115889",
+          "role": "customer",
+          "created_at": "Tue Oct 31 21:43:56 +0000 2017",
+          "text": "@SpotifyCares @115890 Groove Music quits & redirect to Spotify. But the W10M App is a bugfest.. Any further Updates possible?"
+        }
+      ]
+    },
+    {
+      "conversation_id": "866",
+      "brand": "SpotifyCares",
+      "turn_count": 4,
+      "resolution_status": "resolved",
+      "turns": [
+        {
+          "tweet_id": "863",
+          "author": "SpotifyCares",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:25:07 +0000 2017",
+          "text": "@115891 No worries. If you have other questions, just give us a shout \ud83d\ude09 /GS"
+        },
+        {
+          "tweet_id": "864",
+          "author": "115891",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:22:05 +0000 2017",
+          "text": "@SpotifyCares ok thx"
+        },
+        {
+          "tweet_id": "865",
+          "author": "SpotifyCares",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:17:55 +0000 2017",
+          "text": "@115891 Hey Mikey! We're afraid there's no way to filter or search that way, but we'll pass that suggestion on to the relevant folks /GS"
+        },
+        {
+          "tweet_id": "866",
+          "author": "115891",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:14:42 +0000 2017",
+          "text": "is there a way to find non-explicit songs that are explicit @SpotifyCares"
+        }
+      ]
+    }
+  ],
+  "VirginTrains": [
+    {
+      "conversation_id": "1180",
+      "brand": "VirginTrains",
+      "turn_count": 3,
+      "resolution_status": "resolved",
+      "turns": [
+        {
+          "tweet_id": "1178",
+          "author": "VirginTrains",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:18:42 +0000 2017",
+          "text": "@115920 You'd need to contact our Aftersales team on 0344 556 5650 from 8am ^CB"
+        },
+        {
+          "tweet_id": "1179",
+          "author": "115920",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:19:44 +0000 2017",
+          "text": "@VirginTrains thanks!"
+        },
+        {
+          "tweet_id": "1180",
+          "author": "115920",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:17:50 +0000 2017",
+          "text": "@VirginTrains hi! i need some help with a booking i need to change, and made a mistake on. who can i contact?"
+        }
+      ]
+    },
+    {
+      "conversation_id": "1185",
+      "brand": "VirginTrains",
+      "turn_count": 3,
+      "resolution_status": "resolved",
+      "turns": [
+        {
+          "tweet_id": "1183",
+          "author": "VirginTrains",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:17:41 +0000 2017",
+          "text": "@115921 Yes it does. You need to select the return journey then in the ticket flexibility menu you can select open return ^CB"
+        },
+        {
+          "tweet_id": "1184",
+          "author": "115921",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:24:43 +0000 2017",
+          "text": "@VirginTrains Thanks, see it now. Real shame about how poor the new App is though."
+        },
+        {
+          "tweet_id": "1185",
+          "author": "115921",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:16:19 +0000 2017",
+          "text": "@VirginTrains Hi- does the new app have an option to buy an open return?"
+        }
+      ]
+    },
+    {
+      "conversation_id": "1189",
+      "brand": "VirginTrains",
+      "turn_count": 10,
+      "resolution_status": "resolved",
+      "turns": [
+        {
+          "tweet_id": "1186",
+          "author": "VirginTrains",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:16:12 +0000 2017",
+          "text": "@115922 Not at this stage sadly, but the some lines will reopen shortly so services will be on the move ^CB"
+        },
+        {
+          "tweet_id": "1187",
+          "author": "115922",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:18:12 +0000 2017",
+          "text": "@VirginTrains Thanks"
+        },
+        {
+          "tweet_id": "1188",
+          "author": "115922",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:14:16 +0000 2017",
+          "text": "@VirginTrains My daughter is on the Euston train stuck just outside Preston. Any timeframes for arrival?"
+        },
+        {
+          "tweet_id": "1189",
+          "author": "VirginTrains",
+          "role": "brand",
+          "created_at": "Tue Oct 31 21:59:22 +0000 2017",
+          "text": "#VTNEW Due to the emergency services dealing with an incident at Preston all lines are closed."
+        },
+        {
+          "tweet_id": "1193",
+          "author": "VirginTrains",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:12:50 +0000 2017",
+          "text": "#VTUPDATE Some lines will be reopened shortly https://t.co/2KqKJLRjei"
+        },
+        {
+          "tweet_id": "1194",
+          "author": "115924",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:13:25 +0000 2017",
+          "text": "@VirginTrains We are enroute to Preston Now from Euston. Will we have to wait it out?"
+        },
+        {
+          "tweet_id": "1208",
+          "author": "VirginTrains",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:14:50 +0000 2017",
+          "text": "@115924 Some lines will be reopening shortly so you'll get through but delays are expected ^CB"
+        },
+        {
+          "tweet_id": "1209",
+          "author": "115924",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:15:54 +0000 2017",
+          "text": "@VirginTrains Thanks, we are an hour away so fingers crossed!!"
+        },
+        {
+          "tweet_id": "4215",
+          "author": "VirginTrains",
+          "role": "brand",
+          "created_at": "Tue Oct 31 23:11:25 +0000 2017",
+          "text": "@116699 Services are still meeting with delays at Preston while the station is closed. ^SB"
+        },
+        {
+          "tweet_id": "4216",
+          "author": "116699",
+          "role": "customer",
+          "created_at": "Tue Oct 31 23:06:40 +0000 2017",
+          "text": "@VirginTrains Are the passengers still stuck"
+        }
+      ]
+    }
+  ],
+  "British_Airways": [
+    {
+      "conversation_id": "872",
+      "brand": "British_Airways",
+      "turn_count": 9,
+      "resolution_status": "unknown",
+      "turns": [
+        {
+          "tweet_id": "867",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:28:36 +0000 2017",
+          "text": "@115892 caused. We're unable to offer a complimentary upgrade, however we can quote an upgrade if you would like us to? ^Jane 2/2"
+        },
+        {
+          "tweet_id": "868",
+          "author": "115892",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:34:33 +0000 2017",
+          "text": "@British_Airways Sure, how much would an upgrade cost, out of curiosity?"
+        },
+        {
+          "tweet_id": "869",
+          "author": "115892",
+          "role": "customer",
+          "created_at": "Wed Nov 01 08:44:59 +0000 2017",
+          "text": "@British_Airways Or, more importantly, are there earlier flights than the itinerary I was rebooked on? That's my preference."
+        },
+        {
+          "tweet_id": "870",
+          "author": "115892",
+          "role": "customer",
+          "created_at": "Wed Nov 01 08:48:52 +0000 2017",
+          "text": "@British_Airways This itinerary is preferred--I was unable to view other options in the \"Manage my Booking\" link included in the original cancelation email. https://t.co/kfddWeSW49"
+        },
+        {
+          "tweet_id": "871",
+          "author": "115892",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:36:37 +0000 2017",
+          "text": "@British_Airways I assume that being Sapphire does not matter? I'll have to find a way from IAD to BWI upon landing... Because that's where my car is parked."
+        },
+        {
+          "tweet_id": "872",
+          "author": "115892",
+          "role": "customer",
+          "created_at": "Tue Oct 31 16:08:21 +0000 2017",
+          "text": "Hi @British_Airways! My flight from MAN--LHR--BWI for Nov. 3 was canceled. I was excited to try your Club 787 product. Only available flight is now to IAD which is a hassle, but rebooked anyway--my only option! Any availability in first class on BA293 for the troubles please?"
+        },
+        {
+          "tweet_id": "873",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Wed Nov 01 09:35:44 +0000 2017",
+          "text": "@115892 Please can you DM us your booking reference, email address and contact number? We can then look into this for you. Thanks. ^Jane"
+        },
+        {
+          "tweet_id": "874",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:26:30 +0000 2017",
+          "text": "@115892 We're so sorry to hear your flight was cancelled, Bryce. We're pleased you've been rebooked, however we're sorry for the hassle this has 1/2"
+        },
+        {
+          "tweet_id": "1980634",
+          "author": "115892",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:29:31 +0000 2017",
+          "text": "@British_Airways Yes... Rebooked to the wrong airport. :-\\"
+        }
+      ]
+    },
+    {
+      "conversation_id": "877",
+      "brand": "British_Airways",
+      "turn_count": 4,
+      "resolution_status": "likely_resolved",
+      "turns": [
+        {
+          "tweet_id": "875",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:26:11 +0000 2017",
+          "text": "@115893 email address and contact telephone number. We'll look into your complaint and contact you for an update 2/2. ^Oliver"
+        },
+        {
+          "tweet_id": "876",
+          "author": "115893",
+          "role": "customer",
+          "created_at": "Tue Nov 07 17:01:39 +0000 2017",
+          "text": "@British_Airways You have all my info. Check with Sanket Thakur. Supposedly, he/she is a \"customer service\" rep. Reference number is 16934380."
+        },
+        {
+          "tweet_id": "877",
+          "author": "115893",
+          "role": "customer",
+          "created_at": "Tue Oct 31 16:47:55 +0000 2017",
+          "text": "@British_Airways will you ever address my complaint/claim? Or, do you just ignore it until the 2 yrs are up?"
+        },
+        {
+          "tweet_id": "879",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:25:34 +0000 2017",
+          "text": "@115893 We apologise for not responding sooner. We're now following you. Please follow us back and send your full name, booking reference, 1/2"
+        }
+      ]
+    },
+    {
+      "conversation_id": "886",
+      "brand": "British_Airways",
+      "turn_count": 114,
+      "resolution_status": "resolved",
+      "turns": [
+        {
+          "tweet_id": "880",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:23:30 +0000 2017",
+          "text": "@115894 email address and contact telephone number. We apologise for the delay in our response 2/2. ^Oliver"
+        },
+        {
+          "tweet_id": "881",
+          "author": "115894",
+          "role": "customer",
+          "created_at": "Tue Oct 31 16:45:37 +0000 2017",
+          "text": "@British_Airways Booking ref MP79V2 and QMAS91 second one is my son's, have sent all info in being told I'm not entitled to anything?"
+        },
+        {
+          "tweet_id": "882",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:23:20 +0000 2017",
+          "text": "@115894 Hi Martin. We'd need to set up a case for you if it hasn't already been made. We're following you. Please send DM with your full name, 1/2"
+        },
+        {
+          "tweet_id": "883",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Tue Oct 31 08:28:10 +0000 2017",
+          "text": "@115894 us your booking ref, email address and contact number. 2/2 ^Linda"
+        },
+        {
+          "tweet_id": "884",
+          "author": "115894",
+          "role": "customer",
+          "created_at": "Mon Oct 30 23:04:31 +0000 2017",
+          "text": "@British_Airways Will you pay me my hotel and good bill for cancelling my flight home"
+        },
+        {
+          "tweet_id": "885",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Tue Oct 31 08:28:00 +0000 2017",
+          "text": "@115894 We're sorry to hear your flight was cancelled, Martin. We can certainly look into this for you. DM 1/2"
+        },
+        {
+          "tweet_id": "886",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Fri Oct 27 13:36:52 +0000 2017",
+          "text": "Get the payday party started with 40 European Destinations for \u00a340 each-way or less"
+        },
+        {
+          "tweet_id": "888",
+          "author": "575783",
+          "role": "customer",
+          "created_at": "Sat Oct 28 20:26:07 +0000 2017",
+          "text": "@British_Airways Can you send me a link to your musical instruments policy, please What instruments have to go in the hold ? .Thanks"
+        },
+        {
+          "tweet_id": "889",
+          "author": "576341",
+          "role": "customer",
+          "created_at": "Fri Oct 27 15:27:35 +0000 2017",
+          "text": "@British_Airways I hope you'll be starting a Scotland to Catalunya service \ud83d\ude0d"
+        },
+        {
+          "tweet_id": "891",
+          "author": "438842",
+          "role": "customer",
+          "created_at": "Fri Oct 27 14:07:58 +0000 2017",
+          "text": "@British_Airways I\u2019m excited for my Paris trip next year...all booked for Fashion Week \ud83d\udc4c\ud83c\udffb"
+        },
+        {
+          "tweet_id": "892",
+          "author": "322361",
+          "role": "customer",
+          "created_at": "Fri Oct 27 14:32:42 +0000 2017",
+          "text": "@British_Airways Unless the flight is overbooked likes yesterday. 7 passengers denied boarding GOT-LHR"
+        },
+        {
+          "tweet_id": "893",
+          "author": "359366",
+          "role": "customer",
+          "created_at": "Fri Oct 27 16:24:14 +0000 2017",
+          "text": "@British_Airways And 90 quid extra to pick your seats to sit together as a couple"
+        },
+        {
+          "tweet_id": "896",
+          "author": "440265",
+          "role": "customer",
+          "created_at": "Fri Oct 27 17:28:48 +0000 2017",
+          "text": "@British_Airways Worst airline in the world and I have flown in Burma and Albania !!"
+        },
+        {
+          "tweet_id": "899",
+          "author": "537554",
+          "role": "customer",
+          "created_at": "Fri Oct 27 21:42:16 +0000 2017",
+          "text": "@British_Airways But add on Seat, Baggage, Food and the air you\u2019ll breath."
+        },
+        {
+          "tweet_id": "905",
+          "author": "445152",
+          "role": "customer",
+          "created_at": "Sat Oct 28 11:36:31 +0000 2017",
+          "text": "@British_Airways Can I get a free flight if I share it on my Instagram, please?"
+        },
+        {
+          "tweet_id": "906",
+          "author": "635878",
+          "role": "customer",
+          "created_at": "Sat Oct 28 12:26:08 +0000 2017",
+          "text": "@British_Airways Flew BA to Hong Kong, male steward \ud83d\udc4d Seats\ud83d\udc4d Drinks trolley through 12hour flight \ud83d\udc4e"
+        },
+        {
+          "tweet_id": "911",
+          "author": "652550",
+          "role": "customer",
+          "created_at": "Sat Oct 28 16:47:34 +0000 2017",
+          "text": "@British_Airways Will be flying with you guys next year, if you insist on upgrading us we promise we won\u2019t complain \ud83d\ude07\ud83d\ude02"
+        },
+        {
+          "tweet_id": "920",
+          "author": "384927",
+          "role": "customer",
+          "created_at": "Fri Oct 27 17:21:16 +0000 2017",
+          "text": "@British_Airways We booked a 3 day break, it left 2hours late and the transfers you suggested got us to the airport HOURS early so only had a 2 1/2 day break"
+        },
+        {
+          "tweet_id": "922",
+          "author": "460741",
+          "role": "customer",
+          "created_at": "Sat Oct 28 15:12:46 +0000 2017",
+          "text": "@British_Airways Thanks However after a 14 hr delay from GLA to Spain with no apology / offer of hotel or compensation I would not recomend flying with you!!"
+        },
+        {
+          "tweet_id": "927",
+          "author": "442922",
+          "role": "customer",
+          "created_at": "Sat Oct 28 06:22:01 +0000 2017",
+          "text": "@British_Airways But @British_Airways still hasn\u2019t paid my compensation for downgrading me on a flight, paid for & seated. Utter incompetence!"
+        },
+        {
+          "tweet_id": "928",
+          "author": "720749",
+          "role": "customer",
+          "created_at": "Sun Oct 29 20:59:32 +0000 2017",
+          "text": "@British_Airways I have flights to Barcelona on the 23rd of Nov. I can't travel now, what should I do? Can I re-book for a future date, they're not flexible"
+        },
+        {
+          "tweet_id": "929",
+          "author": "580613",
+          "role": "customer",
+          "created_at": "Sun Oct 29 22:45:35 +0000 2017",
+          "text": "@British_Airways Your fare finder would be more use if you could select your departure airport. Showing only London departures is pointless for many of us."
+        },
+        {
+          "tweet_id": "933",
+          "author": "451549",
+          "role": "customer",
+          "created_at": "Sun Oct 29 14:44:16 +0000 2017",
+          "text": "@British_Airways My wife was diagnosed with breast cancer last month. BA want 2 charge her 2 move her ticket that she cant take.\n#BreastCancerAwarenessMonth"
+        },
+        {
+          "tweet_id": "935",
+          "author": "578269",
+          "role": "customer",
+          "created_at": "Sun Oct 29 18:41:34 +0000 2017",
+          "text": "@British_Airways Have been waiting weeks for cancellation compensation cheque (which I was told was being raised) and no reply to 2 reminders. Please assist."
+        },
+        {
+          "tweet_id": "936",
+          "author": "580704",
+          "role": "customer",
+          "created_at": "Mon Oct 30 17:26:48 +0000 2017",
+          "text": "@British_Airways Really?Had to pay \u20ac460 for a return flight from DUS to LHR on Oct 10th,how do tariffs work then, are they temperamental to maximise profits?"
+        },
+        {
+          "tweet_id": "940",
+          "author": "702403",
+          "role": "customer",
+          "created_at": "Sun Oct 29 11:22:42 +0000 2017",
+          "text": "@British_Airways Is it true you give discounts to over 60s?"
+        },
+        {
+          "tweet_id": "942",
+          "author": "705632",
+          "role": "customer",
+          "created_at": "Sun Oct 29 12:08:00 +0000 2017",
+          "text": "@British_Airways Yes please. \u2708\ud83d\udcba"
+        },
+        {
+          "tweet_id": "945",
+          "author": "712457",
+          "role": "customer",
+          "created_at": "Sun Oct 29 16:00:02 +0000 2017",
+          "text": "@British_Airways What do the bags cost?"
+        },
+        {
+          "tweet_id": "946",
+          "author": "690765",
+          "role": "customer",
+          "created_at": "Sun Oct 29 17:10:54 +0000 2017",
+          "text": "@British_Airways I'm yet to find any at that price."
+        },
+        {
+          "tweet_id": "952",
+          "author": "720991",
+          "role": "customer",
+          "created_at": "Mon Oct 30 05:55:27 +0000 2017",
+          "text": "@British_Airways Done it!!\n#eau18 #Copenhagen"
+        },
+        {
+          "tweet_id": "955",
+          "author": "729219",
+          "role": "customer",
+          "created_at": "Mon Oct 30 15:15:45 +0000 2017",
+          "text": "@British_Airways How about a deal on flights back to #NewZealand in January \ud83d\ude4c"
+        },
+        {
+          "tweet_id": "958",
+          "author": "734257",
+          "role": "customer",
+          "created_at": "Mon Oct 30 18:27:17 +0000 2017",
+          "text": "@British_Airways Will this apply to flights to Innsbruck please?"
+        },
+        {
+          "tweet_id": "959",
+          "author": "581503",
+          "role": "customer",
+          "created_at": "Mon Oct 30 19:21:51 +0000 2017",
+          "text": "@British_Airways When will you pay mine and @100184 compensation that was due 4 months ago?!"
+        },
+        {
+          "tweet_id": "851882",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sat Oct 28 20:17:02 +0000 2017",
+          "text": "@322361 We're sorry you feel this way, Ian. This is something most airlines do. We do hope to welcome you and your employees on board again soon. ^L"
+        },
+        {
+          "tweet_id": "851883",
+          "author": "322361",
+          "role": "customer",
+          "created_at": "Sat Oct 28 20:38:15 +0000 2017",
+          "text": "@British_Airways Most airlines have a different approach. Usually asking at checkin or the gate if passengers would like to catch a later flight. Not BA thou"
+        },
+        {
+          "tweet_id": "851884",
+          "author": "322361",
+          "role": "customer",
+          "created_at": "Sat Oct 28 12:46:31 +0000 2017",
+          "text": "@British_Airways BA should have a good look at this overbooking policy. No employee of my company will ever fly BA again whilst on business."
+        },
+        {
+          "tweet_id": "851885",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sun Oct 29 08:55:43 +0000 2017",
+          "text": "@322361 We appreciate your frustration, Ian. We can only offer our sincere apologies for any inconvenience caused. ^Cody"
+        },
+        {
+          "tweet_id": "851886",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sat Oct 28 11:55:09 +0000 2017",
+          "text": "@322361 empty seats, we do oversell our flights. 2/2 ^Linda"
+        },
+        {
+          "tweet_id": "851887",
+          "author": "322361",
+          "role": "customer",
+          "created_at": "Sat Oct 28 08:30:48 +0000 2017",
+          "text": "@British_Airways BA agents followed the rules, rebooked on a later flight and the BA compensation card. The point is overbooking is immoral..........."
+        },
+        {
+          "tweet_id": "851888",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sat Oct 28 11:54:59 +0000 2017",
+          "text": "@322361 We appreciate your feedback, Ian. We do get customers who don't turn up for their flights. To keep our fares low and not to have 1/2"
+        },
+        {
+          "tweet_id": "851889",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Fri Oct 27 23:28:32 +0000 2017",
+          "text": "@322361 occasion. I hope our airport staff rebooked you and offered compensation? If not, please DM your reference, email and contact number 2/3"
+        },
+        {
+          "tweet_id": "851890",
+          "author": "322361",
+          "role": "customer",
+          "created_at": "Sat Oct 28 08:32:16 +0000 2017",
+          "text": "@British_Airways .......selling seats you don\u2019t have. Even Ryanair dong do it."
+        },
+        {
+          "tweet_id": "851891",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Fri Oct 27 23:28:39 +0000 2017",
+          "text": "@322361 and we'll be happy to take a look. ^BS 3/3"
+        },
+        {
+          "tweet_id": "851892",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Fri Oct 27 23:27:04 +0000 2017",
+          "text": "@322361 Hi Ian, most airlines oversell flights in order to keep fares as low as possible, but I'm sorry to hear we misjudged the numbers on this 1/3"
+        },
+        {
+          "tweet_id": "1369759",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Fri Oct 27 23:09:04 +0000 2017",
+          "text": "@438842 Hi Tejinder. We're looking forward to seeing you on board. ^N"
+        },
+        {
+          "tweet_id": "1369760",
+          "author": "438842",
+          "role": "customer",
+          "created_at": "Fri Oct 27 23:12:33 +0000 2017",
+          "text": "@British_Airways Awww thank you \ud83d\ude0a"
+        },
+        {
+          "tweet_id": "1374317",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sat Oct 28 00:58:07 +0000 2017",
+          "text": "@359366 let alone that you will be able to sit together. (2/2) ^N"
+        },
+        {
+          "tweet_id": "1374318",
+          "author": "353812",
+          "role": "customer",
+          "created_at": "Sat Oct 28 06:55:30 +0000 2017",
+          "text": "@British_Airways @359366 Shows how budget you have become."
+        },
+        {
+          "tweet_id": "1374319",
+          "author": "359366",
+          "role": "customer",
+          "created_at": "Sat Oct 28 07:34:53 +0000 2017",
+          "text": "@British_Airways Poor show then, \u00a31000 spent on 2 short haul Club Europe tickets and \u00a390 to pick seats. Appalling rip off."
+        },
+        {
+          "tweet_id": "1374320",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sat Oct 28 00:57:52 +0000 2017",
+          "text": "@359366 Hi Joseph. We're sorry you're disappointed with the charge to pre-book seats. We can never guarantee a particular seat to anyone, (1/2)"
+        },
+        {
+          "tweet_id": "1375825",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sat Oct 28 01:47:12 +0000 2017",
+          "text": "@440265 Hi Tricia. We're really sorry to hear you feel this way. ^N"
+        },
+        {
+          "tweet_id": "1375826",
+          "author": "440265",
+          "role": "customer",
+          "created_at": "Sat Oct 28 07:33:14 +0000 2017",
+          "text": "@British_Airways Don\u2019t worry will be flying with you to Costa Rica soon (Business) I am forced to, because it is the only direct routeLet\u2019s see what happens"
+        },
+        {
+          "tweet_id": "1375827",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sat Oct 28 11:16:58 +0000 2017",
+          "text": "@440265 We look forward to welcoming you on board to Costa Rica, Tricia. We hope you have a better experience this time. ^Lynn"
+        },
+        {
+          "tweet_id": "1375828",
+          "author": "440268",
+          "role": "customer",
+          "created_at": "Mon Oct 30 10:09:30 +0000 2017",
+          "text": "@440265 @British_Airways wentCosta Rica premium economy ...it was dreadful Rude staff who ignored us. No phone chargers tv screens not Working ..rubbish experience"
+        },
+        {
+          "tweet_id": "1375829",
+          "author": "440265",
+          "role": "customer",
+          "created_at": "Sat Oct 28 15:13:29 +0000 2017",
+          "text": "@British_Airways Thank You I assumed no one read these tweets or cared about them as my feedback has always been ignored before. I look forward to the flight"
+        },
+        {
+          "tweet_id": "1375830",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sun Oct 29 00:14:20 +0000 2017",
+          "text": "@440265 Hey, Tricia. All feedback is appreciated both good and bad. We look forward to welcoming you on board. ^Lisa"
+        },
+        {
+          "tweet_id": "1375831",
+          "author": "440266",
+          "role": "customer",
+          "created_at": "Mon Oct 30 07:57:16 +0000 2017",
+          "text": "@440265 @British_Airways I assure you, the world takes notice of them, even when BA don't."
+        },
+        {
+          "tweet_id": "1375832",
+          "author": "440267",
+          "role": "customer",
+          "created_at": "Mon Oct 30 15:32:52 +0000 2017",
+          "text": "@440265 @British_Airways So you came here just to slander?"
+        },
+        {
+          "tweet_id": "1375833",
+          "author": "440265",
+          "role": "customer",
+          "created_at": "Mon Oct 30 10:20:20 +0000 2017",
+          "text": "@440266 @British_Airways I hope so - I avoid wherever possible ( and I fly upgraded longhaul 7 or 8 times a year but they still don\u2019t care )"
+        },
+        {
+          "tweet_id": "1375834",
+          "author": "440265",
+          "role": "customer",
+          "created_at": "Mon Oct 30 10:18:08 +0000 2017",
+          "text": "@440268 @British_Airways We have travelled Premium to Brazil and Male in the Maldives and Business to Albania -treated like dirt each time. Hope this is better"
+        },
+        {
+          "tweet_id": "1376251",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sat Oct 28 02:07:09 +0000 2017",
+          "text": "@384927 via this channel, but you can send your feedback to BA Holidays at __email__. ^BS 2/2"
+        },
+        {
+          "tweet_id": "1376252",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sat Oct 28 02:06:45 +0000 2017",
+          "text": "@384927 I can understand your disappointment, Mark, but the French ATC strike was outside our control. I'm afraid we can't help with transfers 1/2"
+        },
+        {
+          "tweet_id": "1387932",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sat Oct 28 10:11:21 +0000 2017",
+          "text": "@442922 Hi Rashda, can you please DM your booking reference, email and number so we can look into this for you. ^Lynn"
+        },
+        {
+          "tweet_id": "1387933",
+          "author": "442922",
+          "role": "customer",
+          "created_at": "Sat Oct 28 17:14:35 +0000 2017",
+          "text": "@British_Airways DM to @3129 didn\u2019t work! Please look into ref: POX2ND & you\u2019ll find my contact details on that booking."
+        },
+        {
+          "tweet_id": "1387934",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sun Oct 29 05:15:39 +0000 2017",
+          "text": "@442922 Hi, Rashda. For security purposes please could you confirm the requested info via DM? We're following you now, so feel free to DM us 1/2"
+        },
+        {
+          "tweet_id": "1387935",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sun Oct 29 05:15:58 +0000 2017",
+          "text": "@442922 anytime, we're here 24/7. Many thanks. ^Lisa 2/2"
+        },
+        {
+          "tweet_id": "1398183",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sat Oct 28 15:57:22 +0000 2017",
+          "text": "@445152 great deals please visit our website by clicking on the following link https://t.co/RVYwJsGtU1.^Jo 2/2"
+        },
+        {
+          "tweet_id": "1398184",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sat Oct 28 15:57:12 +0000 2017",
+          "text": "@445152 Hi Paul, we would love to give out free flights but unfortunately it's not possible. However, we do have some 1/2"
+        },
+        {
+          "tweet_id": "1468001",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Thu Nov 02 23:56:50 +0000 2017",
+          "text": "@460741 Thanks for getting back ti us but we do need you to DM the info we requested. We'll not be able to help otherwise. ^SR"
+        },
+        {
+          "tweet_id": "1468002",
+          "author": "460741",
+          "role": "customer",
+          "created_at": "Tue Nov 07 12:21:37 +0000 2017",
+          "text": "@British_Airways DM sent. Many thanks"
+        },
+        {
+          "tweet_id": "1468003",
+          "author": "460741",
+          "role": "customer",
+          "created_at": "Thu Nov 02 08:52:49 +0000 2017",
+          "text": "@British_Airways Reference No. 16802619"
+        },
+        {
+          "tweet_id": "1468004",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Mon Oct 30 09:27:32 +0000 2017",
+          "text": "@460741 We're concerned to hear this. Can you send us your full name, booking ref and email address please? We're going to look into this. ^Amy"
+        },
+        {
+          "tweet_id": "1468005",
+          "author": "460741",
+          "role": "customer",
+          "created_at": "Sun Oct 29 18:47:48 +0000 2017",
+          "text": "@British_Airways Thanks for your reply Lisa. I have submitted several complaints with no replies."
+        },
+        {
+          "tweet_id": "1468006",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sun Oct 29 00:10:09 +0000 2017",
+          "text": "@460741 This isn't good to hear. Did you submit a complaint. ^Lisa"
+        },
+        {
+          "tweet_id": "1468007",
+          "author": "537322",
+          "role": "customer",
+          "created_at": "Sun Oct 29 16:49:17 +0000 2017",
+          "text": "@British_Airways @460741 Probably not! With only one follower seems highly authentic twitter member"
+        },
+        {
+          "tweet_id": "1789525",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sat Oct 28 06:47:26 +0000 2017",
+          "text": "@537554 Morning Simon. Is there anything we can help you with? ^Linda"
+        },
+        {
+          "tweet_id": "1935293",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sun Oct 29 08:31:48 +0000 2017",
+          "text": "@575783 Hi Sandra, if you follow the link below you'll be able to see all the info on travelling with instruments. https://t.co/pMcrAVfEQB. ^Cody"
+        },
+        {
+          "tweet_id": "1936894",
+          "author": "260199",
+          "role": "customer",
+          "created_at": "Sun Oct 29 05:04:23 +0000 2017",
+          "text": "@British_Airways @322361 In which case you\u2019ve just lost a customer. Don\u2019t try to sell me a good deal...only to tell me I might not actually get seat once at airport!"
+        },
+        {
+          "tweet_id": "1936895",
+          "author": "576232",
+          "role": "customer",
+          "created_at": "Sun Oct 29 20:38:19 +0000 2017",
+          "text": "@British_Airways @322361 Most airlines oversell flights because who cares about the passengers #FTFY"
+        },
+        {
+          "tweet_id": "1937323",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sat Oct 28 00:34:16 +0000 2017",
+          "text": "@576341 Thanks for your suggestion about our route network. I've passed it on, and you can see any changes at https://t.co/Gg0P82aQ84. ^BS"
+        },
+        {
+          "tweet_id": "1945457",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Mon Oct 30 09:09:54 +0000 2017",
+          "text": "@578269 Hi Steve, we're concerned to hear this. Can you send us your full name, booking ref and email address please? We're going to look this. ^A"
+        },
+        {
+          "tweet_id": "1953930",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sun Oct 29 17:50:57 +0000 2017",
+          "text": "@451549 Hi Charles, we'll be happy to take a look at this and see if we're able to assist. Please DM full name, booking reference and email 1/2"
+        },
+        {
+          "tweet_id": "1953931",
+          "author": "451549",
+          "role": "customer",
+          "created_at": "Mon Oct 30 06:54:10 +0000 2017",
+          "text": "@British_Airways DM? We are travelling to London today to see an oncologist and so will be in touch tomorrow."
+        },
+        {
+          "tweet_id": "1953932",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Mon Oct 30 13:16:42 +0000 2017",
+          "text": "@451549 No problem, Charles. Direct Message when you can. ^Gill"
+        },
+        {
+          "tweet_id": "1953933",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sun Oct 29 17:51:36 +0000 2017",
+          "text": "@451549 address for security purposes. Please be aware we'll need to speak with your wife if you're not named in the booking. 2/2 ^JulieR"
+        },
+        {
+          "tweet_id": "1956443",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Mon Oct 30 17:26:19 +0000 2017",
+          "text": "@580613 Hi Ewan, please click on the following link for more information where we fly to and from https://t.co/UNnJO3aKhB. Hope this helps?^Jo"
+        },
+        {
+          "tweet_id": "1956444",
+          "author": "580613",
+          "role": "customer",
+          "created_at": "Mon Oct 30 19:12:56 +0000 2017",
+          "text": "@British_Airways Thank you, doesn\u2019t help with my last query though."
+        },
+        {
+          "tweet_id": "1956445",
+          "author": "580613",
+          "role": "customer",
+          "created_at": "Mon Oct 30 16:40:49 +0000 2017",
+          "text": "@British_Airways I suspected that. Your cheap flight finder shows all destinations ex London. How do I get same for other departure airports?"
+        },
+        {
+          "tweet_id": "1956446",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Mon Oct 30 16:34:34 +0000 2017",
+          "text": "@580613 The London Airports are our main hubs Ewan. Outside of seasonal flights, all the domestic flights go through London. ^Kit"
+        },
+        {
+          "tweet_id": "1956447",
+          "author": "580613",
+          "role": "customer",
+          "created_at": "Mon Oct 30 13:56:04 +0000 2017",
+          "text": "@British_Airways Thanks, but that didn\u2019t help. Where on your website can I find a list of all the places you can fly to from a given non-London airport?"
+        },
+        {
+          "tweet_id": "1956448",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Mon Oct 30 11:54:50 +0000 2017",
+          "text": "@580613 There is an option for other departures, Ewan: https://t.co/0wH4o6dKGV. ^Cec"
+        },
+        {
+          "tweet_id": "1956891",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Mon Oct 30 18:05:14 +0000 2017",
+          "text": "@580704 Hi there, we always have a selection of fares available for every flight. The fare will depend on the type of ticket you purchase. ^Sarah"
+        },
+        {
+          "tweet_id": "1956892",
+          "author": "580704",
+          "role": "customer",
+          "created_at": "Mon Oct 30 18:14:22 +0000 2017",
+          "text": "@British_Airways Hi Sarah, thanks for replying. it's was a standard one-way eco flight from DUS.\nRegards"
+        },
+        {
+          "tweet_id": "1956893",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Mon Oct 30 19:44:50 +0000 2017",
+          "text": "@580704 The price you pay will depend on when you book and what we have available. Our best fares need to be booked in advance. ^Gareth"
+        },
+        {
+          "tweet_id": "1960572",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Mon Oct 30 22:26:55 +0000 2017",
+          "text": "@581503 Hi there, can you DM your case reference, full name, email address and contact number and we'll look into it for you. Thanks. ^Fiona"
+        },
+        {
+          "tweet_id": "1980573",
+          "author": "308622",
+          "role": "customer",
+          "created_at": "Tue Oct 31 23:00:46 +0000 2017",
+          "text": "@British_Airways @115894 Of course they won\u2019t, they say they will but they won\u2019t, ba customer service is awful"
+        },
+        {
+          "tweet_id": "2166629",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sat Oct 28 18:34:45 +0000 2017",
+          "text": "@635878 Sounds like you had a great flight, Alexandra. Hope we can welcome you on board again very soon.^Jo"
+        },
+        {
+          "tweet_id": "2237757",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sun Oct 29 05:06:12 +0000 2017",
+          "text": "@652550 We look forward to welcoming you on board, James. Don't complain though! That's just mean. ^Lisa"
+        },
+        {
+          "tweet_id": "2451033",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sun Oct 29 17:06:29 +0000 2017",
+          "text": "@702403 Hi there, I'm afraid we don't offer any discount. ^JR"
+        },
+        {
+          "tweet_id": "2451034",
+          "author": "702403",
+          "role": "customer",
+          "created_at": "Sun Oct 29 17:08:12 +0000 2017",
+          "text": "@British_Airways Ah. I saw on a forum that you did but as I had never seen it on yr website I thought I wld check. Many thanks."
+        },
+        {
+          "tweet_id": "2451035",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Mon Oct 30 05:03:36 +0000 2017",
+          "text": "@702403 We're always happy to answer you questions. We'll hopefully see you on board soon. ^SR"
+        },
+        {
+          "tweet_id": "2465850",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Sun Oct 29 19:57:43 +0000 2017",
+          "text": "@705632 Have you got anywhere in mind, Julie? ^JulieR"
+        },
+        {
+          "tweet_id": "2465851",
+          "author": "705632",
+          "role": "customer",
+          "created_at": "Mon Oct 30 00:04:48 +0000 2017",
+          "text": "@British_Airways Yes. Bordeaux."
+        },
+        {
+          "tweet_id": "2465852",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Mon Oct 30 12:28:32 +0000 2017",
+          "text": "@705632 Hi Julie, there's some great deals to be found for Bordeaux. We look forward to welcoming you on board! ^L"
+        },
+        {
+          "tweet_id": "2496498",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Mon Oct 30 01:59:11 +0000 2017",
+          "text": "@712457 Our hand luggage allowance is very generous so you shouldn't need additional luggage, Nick. ^SR"
+        },
+        {
+          "tweet_id": "2511332",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Mon Oct 30 05:24:37 +0000 2017",
+          "text": "@690765 They're definitely there, Patrick. We hope you find what you need soon. ^SR"
+        },
+        {
+          "tweet_id": "2532610",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Mon Oct 30 12:03:32 +0000 2017",
+          "text": "@720749 Hi Helen, what date are you looking to change to? Can you send us your full name, booking ref and email address please? ^Amy"
+        },
+        {
+          "tweet_id": "2532611",
+          "author": "720749",
+          "role": "customer",
+          "created_at": "Mon Oct 30 12:33:23 +0000 2017",
+          "text": "@British_Airways Hi, I would be looking to re-book for May or September 2018 (all depends on penalty) res is; 2SNTEQ my email is __email__"
+        },
+        {
+          "tweet_id": "2533700",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Mon Oct 30 12:50:56 +0000 2017",
+          "text": "@720991 Please keep an eye on our website for the sale details. Here's the link: https://t.co/RVYwJsGtU1. ^Gill"
+        },
+        {
+          "tweet_id": "2571493",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Mon Oct 30 17:35:05 +0000 2017",
+          "text": "@729219 You'll need to speak with our Sales team to discuss making a new booking. ^Beth"
+        },
+        {
+          "tweet_id": "2592691",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Mon Oct 30 20:07:58 +0000 2017",
+          "text": "@734257 We're sorry Gray. Unfortunately, we can't see the whole conversation to answer your question. ^Kit"
+        },
+        {
+          "tweet_id": "2592692",
+          "author": "734257",
+          "role": "customer",
+          "created_at": "Mon Oct 30 20:41:04 +0000 2017",
+          "text": "@British_Airways Is Innsbruck included in your forty destinations for \u00a3 40 each way?"
+        },
+        {
+          "tweet_id": "2592693",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Tue Oct 31 05:17:01 +0000 2017",
+          "text": "@734257 on the link, click on 'PARTY PAYDAY'. I hope you find this helpful. 2/2 ^David"
+        },
+        {
+          "tweet_id": "2592694",
+          "author": "British_Airways",
+          "role": "brand",
+          "created_at": "Tue Oct 31 05:16:21 +0000 2017",
+          "text": "@734257 Hi there, the details of this offer can be found by using the following link: https://t.co/RVYwJsGtU1. Once you've clicked 1/2"
+        }
+      ]
+    }
+  ],
+  "comcastcares": [
+    {
+      "conversation_id": "982",
+      "brand": "comcastcares",
+      "turn_count": 3,
+      "resolution_status": "unresolved",
+      "turns": [
+        {
+          "tweet_id": "980",
+          "author": "comcastcares",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:27:52 +0000 2017",
+          "text": "@115898 I definitely want to make sure your charges are correct. Please DM me your address and phone# so I can better assist. -SLM"
+        },
+        {
+          "tweet_id": "981",
+          "author": "115898",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:48:56 +0000 2017",
+          "text": "@comcastcares \u2714"
+        },
+        {
+          "tweet_id": "982",
+          "author": "115898",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:08:27 +0000 2017",
+          "text": ".@comcastcares tired of getting charged for equipment that was returned months ago. Please stop it."
+        }
+      ]
+    },
+    {
+      "conversation_id": "985",
+      "brand": "comcastcares",
+      "turn_count": 4,
+      "resolution_status": "resolved",
+      "turns": [
+        {
+          "tweet_id": "983",
+          "author": "comcastcares",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:27:28 +0000 2017",
+          "text": "@115899 address, and phone number so I can assist further with this issue. Thanks! -KW"
+        },
+        {
+          "tweet_id": "984",
+          "author": "115899",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:38:29 +0000 2017",
+          "text": "@comcastcares Sent and thank you"
+        },
+        {
+          "tweet_id": "985",
+          "author": "115899",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:11:40 +0000 2017",
+          "text": "@115900 hi I got some odd text alert from you I don't have your service why would I get alerts"
+        },
+        {
+          "tweet_id": "986",
+          "author": "comcastcares",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:27:24 +0000 2017",
+          "text": "@115899 Hi, I'll be happy to look into the text you received and see what I can do to help. Please send a DM with your full name,"
+        }
+      ]
+    },
+    {
+      "conversation_id": "989",
+      "brand": "comcastcares",
+      "turn_count": 6,
+      "resolution_status": "resolved",
+      "turns": [
+        {
+          "tweet_id": "987",
+          "author": "comcastcares",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:20:16 +0000 2017",
+          "text": "@115901 Hello, have you checked your scheduled menu? You may have a series recording scheduled. - Matt"
+        },
+        {
+          "tweet_id": "988",
+          "author": "115901",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:35:01 +0000 2017",
+          "text": "@comcastcares Phoenix Suns are on auto record. NBA Team Channel 752 trying to record tonight. I only want regular broadcast games recorded like TiVo does."
+        },
+        {
+          "tweet_id": "989",
+          "author": "115901",
+          "role": "customer",
+          "created_at": "Tue Oct 31 22:01:44 +0000 2017",
+          "text": "Why does @115900 record programs on my DVR from channels I don't subscribe to? Blank recordings. I don't have NBA LP! #UpgradeYourSoftware! https://t.co/0ir2a2rSt1"
+        },
+        {
+          "tweet_id": "990",
+          "author": "comcastcares",
+          "role": "brand",
+          "created_at": "Tue Oct 31 22:35:30 +0000 2017",
+          "text": "@115901 If you set a recording for a sports team it will try to record it on any available network. - Matt"
+        },
+        {
+          "tweet_id": "991",
+          "author": "115901",
+          "role": "customer",
+          "created_at": "Tue Oct 31 23:14:47 +0000 2017",
+          "text": "@comcastcares Thanks for your reply but that's why I said Update your Software. If @115902 knows not to record on an unavailable channel, it's software."
+        },
+        {
+          "tweet_id": "992",
+          "author": "comcastcares",
+          "role": "brand",
+          "created_at": "Tue Oct 31 23:18:58 +0000 2017",
+          "text": "@115901 We can certainly share your feedback moving forward as we're always looking to improve the customer experience. -DSC"
+        }
+      ]
+    }
+  ]
+}
