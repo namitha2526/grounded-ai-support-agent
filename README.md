@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Grounded AI Customer Support System (`AmazonHelp`)
 
 [![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/downloads/release/python-3119/)
@@ -187,3 +188,7 @@ hiver-support-agent/
 
 ## 📝 License
 Distributed under the MIT License.
+=======
+# Hiver_sde_intern_assessment
+AI-powered Amazon customer support agent built using RAG, Qwen3, FAISS, and BGE Reranker. Classifies customer intents, retrieves relevant historical support conversations, generates grounded responses, and intelligently escalates sensitive issues to human agents.
+>>>>>>> origin/main
