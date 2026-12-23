@@ -1,10 +1,16 @@
-Grounded AI Customer Support System (AmazonHelp)
-!Python 3.11
-!License: MIT
-!PyTest Passed
-Production-grade, grounded AI customer support classification, retrieval, escalation, and response system built for AmazonHelp as part of the Hiver SDE Intern Take-Home Assignment.
+# Grounded AI Customer Support System (`AmazonHelp`)
 
-🎯 System Architecture Overview
+![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![PyTest Passed](https://img.shields.io/badge/pytest-passed-brightgreen.svg)
+
+Production-grade, grounded AI customer support classification, retrieval, escalation, and response system built for **`AmazonHelp`** as part of the Hiver SDE Intern Take-Home Assignment.
+
+---
+
+## 🎯 System Architecture Overview
+
+```mermaid
 flowchart TD
     A[Inbound Customer Message + Context] --> B[Intent Classifier]
     B -->|Intent + Confidence| C[Qwen Dense Embedder & FAISS Search]
@@ -14,16 +20,24 @@ flowchart TD
     F -->|ESCALATE| G[Output: ESCALATE + Reason + Evidence IDs]
     F -->|AUTO-HANDLE| H[Qwen Grounded Response Generator]
     H --> I[Output: AUTO-HANDLE + Response + Evidence IDs]
+```
 
-🚀 Key System Features
-Empirical Brand Selection: Built for AmazonHelp (82,498 total conversations, 51,202 multi-turn conversations, lowest 2.0% DM redirect noise).
-11-Intent Grounded Taxonomy: Data-derived taxonomy with explicit inclusion/exclusion criteria.
-Zero Data-Leakage Guarantee: Conversation-level split isolating evaluation conversations (data/golden_eval.jsonl) completely from the retrieval corpus (eval_split_ids.json).
-Explicit Escalation Guard: Deterministic policy layer filtering financial disputes, account security locks, seller disputes, and low confidence queries.
-Grounded Response Generation: Response generator strictly constrained to prevent hallucinated refunds, fake delivery guarantees, or unverified company policies.
-Multi-Dimensional Evaluation Suite: Measures Intent Accuracy & Macro-F1, Retrieval Recall@K/MRR, Escalation Precision/Recall, LLM-as-Judge 1-5 Rubric, and Human vs Judge Alignment.
+---
 
-🛠️ Installation & Setup
+## 🚀 Key System Features
+
+1. **Empirical Brand Selection**: Built for `AmazonHelp` (82,498 total conversations, 51,202 multi-turn conversations, lowest 2.0% DM redirect noise).
+2. **11-Intent Grounded Taxonomy**: Data-derived taxonomy with explicit inclusion/exclusion criteria.
+3. **Zero Data-Leakage Guarantee**: Conversation-level split isolating evaluation conversations (`data/golden_eval.jsonl`) completely from the retrieval corpus (`eval_split_ids.json`).
+4. **Explicit Escalation Guard**: Deterministic policy layer filtering financial disputes, account security locks, seller disputes, and low confidence queries.
+5. **Grounded Response Generation**: Response generator strictly constrained to prevent hallucinated refunds, fake delivery guarantees, or unverified company policies.
+6. **Multi-Dimensional Evaluation Suite**: Measures Intent Accuracy & Macro-F1, Retrieval Recall@K/MRR, Escalation Precision/Recall, LLM-as-Judge 1-5 Rubric, and Human vs Judge Alignment.
+
+---
+
+## 🛠️ Installation & Setup
+
+```bash
 # 1. Clone repository
 git clone https://github.com/namitha2526/Hiver_sde_intern_assessment.git
 cd Hiver_sde_intern_assessment
@@ -33,50 +47,47 @@ pip install -r requirements.txt
 
 # 3. Environment configuration (optional)
 cp .env.example .env
+```
 
-📊 Running the Reproduction Pipeline
+---
+
+## 📊 Running the Reproduction Pipeline
+
 Run the full evaluation pipeline reproducibly with a single command:
+
+```bash
 # Execute end-to-end index building and evaluation pipeline
 python -m scripts.run_pipeline
 
 # Run fast evaluation on a sample subset (e.g. 50 records)
 python -m scripts.run_pipeline --sample-size 50
+```
 
-🧪 Unit Tests
-Run the full automated test suite via pytest:
+---
+
+## 🧪 Unit Tests
+
+Run the full automated test suite via `pytest`:
+
+```bash
 python -m pytest
+```
 
-📈 Evaluation Results Summary
-Model / Module
-Intent Accuracy
-Macro-F1
-Escalation Precision
-Escalation Recall
-Missed Escalation Rate
-LLM Judge Score
-Baseline 1 (Majority Class)
-0.1750
-0.0271
-—
-—
-—
-—
-Baseline 2 (TF-IDF + LogReg)
-0.9500
-0.9501
-—
-—
-—
-—
-Main System Agent
-0.9200
-0.9201
-0.2515
-0.8958
-0.1042
-4.88 / 5.0
+---
 
-💻 Example API Usage
+## 📈 Evaluation Results Summary
+
+| Model / Module | Intent Accuracy | Macro-F1 | Escalation Precision | Escalation Recall | Missed Escalation Rate | LLM Judge Score |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Baseline 1 (Majority Class)** | 0.1750 | 0.0271 | — | — | — | — |
+| **Baseline 2 (TF-IDF + LogReg)** | **0.9500** | **0.9501** | — | — | — | — |
+| **Main System Agent** | **0.9200** | **0.9201** | **0.2515** | **0.8958** | **0.1042** | **4.88 / 5.0** |
+
+---
+
+## 💻 Example API Usage
+
+```python
 from src.agent import AmazonSupportAgent
 
 agent = AmazonSupportAgent()
@@ -108,8 +119,13 @@ print(res2)
 #   "escalation_reason": "Financial payment disputes and bank refunds require human billing agent authorization.",
 #   "evidence_ids": ["210", "315"]
 # }
+```
 
-📂 Repository Structure
+---
+
+## 📂 Repository Structure
+
+```text
 Hiver_sde_intern_assessment/
 ├── README.md
 ├── requirements.txt
@@ -166,6 +182,10 @@ Hiver_sde_intern_assessment/
     ├── test_retrieval.py
     ├── test_escalation.py
     └── test_agent.py
+```
 
-📝 License
+---
+
+## 📝 License
+
 Distributed under the MIT License.
