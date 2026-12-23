@@ -4,7 +4,7 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![PyTest Passed](https://img.shields.io/badge/pytest-passed-brightgreen.svg)
 
-Production-grade, grounded AI customer support classification, retrieval, escalation, and response system built for **`AmazonHelp`** as part of the Hiver SDE Intern Take-Home Assignment.
+Production-grade, grounded AI customer support classification, retrieval, escalation, and response system built for **`AmazonHelp`**.
 
 ---
 
@@ -39,8 +39,8 @@ flowchart TD
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/namitha2526/Hiver_sde_intern_assessment.git
-cd Hiver_sde_intern_assessment
+git clone https://github.com/namitha2526/grounded-ai-support-agent.git
+cd grounded-ai-support-agent
 
 # 2. Install dependencies
 pip install -r requirements.txt
@@ -126,7 +126,7 @@ print(res2)
 ## 📂 Repository Structure
 
 ```text
-Hiver_sde_intern_assessment/
+grounded-ai-support-agent/
 ├── README.md
 ├── requirements.txt
 ├── .env.example
